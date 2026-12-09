@@ -39,6 +39,7 @@ dárek = present / gift
 chlebíček = open sandwich
 svíčka = candle
 gratulovat = to congratulate | + dative
+děkovat = to thank | + dative: děkuju vám, děkuju za dárek.
 Všechno nejlepší! = happy birthday / all the best
 Na zdraví! = cheers
 `.split('\n')) {

@@ -9,11 +9,11 @@ const KEY = 'czech-learning';
 let DB = { items: {}, cases: {}, log: [], tests: {}, hw: {} };
 try { DB = { ...DB, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch {}
 function save() { try { localStorage.setItem(KEY, JSON.stringify(DB)); } catch { $('#storage-warning').hidden = false; } }
-function remember(it, ok) {
+function remember(it, ok, hinted) {
   const r = DB.items[it.id] ||= [0, 0], day = todayNo(), due = r[2] == null || r[2] <= day;
   r[ok ? 0 : 1]++;
   // When to ask again: a wrong answer comes back tomorrow, a right one waits longer each time
-  if (!ok) { r[3] = 1; r[2] = day + 1; } else if (due) { r[3] = r[3] ? Math.min(60, Math.round(r[3] * 2.3)) : 3; r[2] = day + r[3]; }
+  if (!ok || hinted) { r[3] = 1; r[2] = day + 1; } else if (due) { r[3] = r[3] ? Math.min(60, Math.round(r[3] * 2.3)) : 3; r[2] = day + r[3]; }
   r[4] = ((r[4] || '') + (ok ? 1 : 0)).slice(-6);
   if (it.c) { const c = DB.cases[it.c] ||= []; c.push(ok ? 1 : 0); if (c.length > 30) c.shift(); }
 }
@@ -77,6 +77,7 @@ function readAnswer(el, name) {
 }
 function verdict(it, v, given) {
   if (v.essay) return `<div class="verdict ${v.ok ? 'ok' : 'no'}"><strong>${v.pts} of 6 points</strong><ul>${v.essay.map(([l, ok]) => `<li>${ok ? 'Yes' : 'Missing'}: ${esc(l)}</li>`).join('')}</ul><p>This check looks for content and length. It cannot judge grammar, so compare with the example or ask Claude to correct it.</p><p lang="cs" class="model">${esc(v.best)}</p></div>`;
+  if (v.ok && v.hinted) return `<div class="verdict watch"><strong>Correct, with ${v.hinted === 1 ? 'a hint' : 'hints'}.</strong> Half points, and it comes back tomorrow.${v.watch ? ' ' + esc(v.watch) : ''}</div>`;
   if (v.ok && v.watch) return `<div class="verdict watch"><strong>Correct, with a slip.</strong> ${esc(v.watch)}</div>`;
   if (v.ok) return `<div class="verdict ok"><strong>Correct.</strong>${it.kind === 'type' ? ` <span lang="cs">${esc(v.best)}</span>` : ''}</div>`;
   return `<div class="verdict no"><strong>Incorrect.</strong> ${given ? '' : 'You left it empty. '}The answer is <b lang="cs">${esc(v.best)}</b>.<p>${esc(v.why)}</p></div>`;
@@ -91,10 +92,17 @@ function runDrill(label, skill, items, back) {
   if (!items.length) { app.innerHTML = `<h1>Nothing here yet</h1><p><a href="${back}">Choose something else</a></p>`; return; }
   let i = 0, score = 0, max = 0; const missed = [];
   function show() {
-    const it = items[i], c = it.c && it.skill === 'Cases' && it.topic !== 'Prepositions' ? CASES[it.c - 1] : null;
+    const it = items[i], c = it.c && it.skill === 'Cases' && it.topic !== 'Prepositions' ? CASES[it.c - 1] : null, hs = hintsFor(it); let used = 0;
     app.innerHTML = `<div class="drill"><div class="progress"><a href="${back}">Stop</a><span>${esc(label)}</span><span>${i + 1} of ${items.length}</span></div>
-      <form autocomplete="off">${itemBody(it, 'a')}<div id="v" aria-live="polite"></div><button class="btn" type="submit">Check</button></form>${it.kind !== 'choice' && it.mode !== 'en' ? letterBar() : ''}</div>`;
+      <form autocomplete="off">${itemBody(it, 'a')}<div id="hints" aria-live="polite"></div><div id="v" aria-live="polite"></div><div class="row"><button class="btn" type="submit">Check</button>${hs.length ? `<button class="btn quiet" type="button" id="hint">Hint: ${HINT_LABEL[hs[0][0]].toLowerCase()}</button>` : ''}</div></form>${it.kind !== 'choice' && it.mode !== 'en' ? letterBar() : ''}</div>`;
     const f = $('form'); let done = false;
+    const hb = $('#hint');
+    if (hb) hb.onclick = () => {
+      const [l, t] = hs[used++];
+      $('#hints').insertAdjacentHTML('beforeend', `<p class="hinttext"><b>${HINT_LABEL[l]}</b> <span lang="${l}">${esc(t)}</span></p>`);
+      if (used < hs.length) hb.textContent = 'Hint: ' + HINT_LABEL[hs[used][0]].toLowerCase(); else hb.remove();
+      const x = $('input[type=text]:not(:disabled)', f); if (x) x.focus();
+    };
     const first = $('input[type=text],textarea', f) || $('input', f); if (first) first.focus({ preventScroll: true });
     f.onsubmit = e => {
       e.preventDefault();
@@ -102,7 +110,8 @@ function runDrill(label, skill, items, back) {
       const g = readAnswer(f, 'a');
       if (!String(g).trim()) { $('#v').innerHTML = '<div class="verdict">Give an answer first, even a guess.</div>'; return; }
       done = true;
-      const v = gradeItem(it, g); score += v.pts; max += it.pts; if (!v.ok) missed.push(it); remember(it, v.ok); save();
+      const v = gradeItem(it, g); if (v.ok && used) { v.pts = it.pts / 2; v.hinted = used; }
+      score += v.pts; max += it.pts; if (!v.ok) missed.push(it); remember(it, v.ok, used > 0); save(); $('#hint')?.remove();
       $$('input,textarea', f).forEach(x => x.disabled = true);
       $('#v').innerHTML = verdict(it, v, g) + (c && !v.ok ? `<p class="after"><a href="#/cases/${c.n}">Read about the ${c.name.toLowerCase()}</a></p>` : '');
       const b = $('.btn', f); b.textContent = i + 1 < items.length ? 'Next' : 'See result'; b.focus();
@@ -189,6 +198,7 @@ function home() {
     <li><a href="#/homework"><b>Homework</b><span>${hw ? `For ${hwDay(hw[0])} ${hwCount(hw).join(' of ')} done` : 'All of Lucie’s homework'}</span></a></li>
     <li><a href="#/classes"><b>Classes</b><span>A log of all ${CLASSES.length} classes so far</span></a></li>
     <li><a href="#/words"><b>Words</b><span>${WORDS.length} words, Czech and English</span></a></li>
+    <li><a href="#/study"><b>Study</b><span>Every word explained, with example sentences. No questions</span></a></li>
     <li><a href="#/grammar"><b>Grammar</b><span>${ALL_GRAMMAR.length} questions from class and homework</span></a></li>
     <li><a href="#/skills"><b>Skills</b><span>Reading, listening, writing and speaking, like the exam</span></a></li>
     <li><a href="#/mistakes"><b>My mistakes</b><span>What you get wrong most, and practice for it</span></a></li>
@@ -202,7 +212,7 @@ function picker(title, intro, topics, start) {
   $$('.topic').forEach(b => b.onclick = () => { const d = new FormData($('form')); start(b.dataset.t, d.get('lv'), +d.get('n')); });
 }
 function words() {
-  picker('Words', 'Easy asks for the English. Hard asks you to write the Czech.', WORD_TOPICS.map(t => [t.name, /^home/.test(t.dates) ? t.dates : 'class ' + t.dates]), (t, lv, n) => {
+  picker('Words', 'Easy asks for the English. Hard asks you to write the Czech. Stuck? Press Hint. To read the words first, open <a href="#/study">Study</a>.', WORD_TOPICS.map(t => [t.name, /^home/.test(t.dates) ? t.dates : /^site/.test(t.dates) ? 'from texts and exercises' : 'class ' + t.dates]), (t, lv, n) => {
     const ws = WORDS.filter(w => !t || w.topic === t);
     let items = ws.flatMap(w => [lv !== 'hard' && wordItem(w, 'choice'), lv !== 'hard' && wordItem(w, 'en'), lv !== 'easy' && wordItem(w, 'cz'), lv === 'mixed' && wordItem(w, 'cz')].filter(Boolean));
     const seen = new Set(); items = choose(items, items.length).filter(it => { const k = it.id.slice(3); return seen.has(k) ? false : seen.add(k); }).slice(0, n);
@@ -238,7 +248,7 @@ function casePage(n) {
   const c = CASES[n - 1]; if (!c) return casesPage();
   const prev = CASES[n - 2], next = CASES[n], tb = tables(c);
   app.innerHTML = `<div class="casehead" style="--c:${c.color};--fg:${c.fg}"><b>${c.n}</b><div><h1>${c.name}</h1><p><span lang="cs">${c.cz}</span> ${c.q}</p></div></div>
-  <div class="prose"><p class="lead">${esc(c.idea)}</p><p>${esc(c.inClass)}</p><h2>When you use it</h2><ul>${c.use.map(u => `<li>${esc(u)}</li>`).join('')}</ul>${c.preps.length ? `<h2>Prepositions</h2><ul class="preps">${c.preps.map(p => { const m = p.match(/^(.*?) \((.*)\)$/); return `<li><b lang="cs">${esc(m[1])}</b> ${esc(m[2])}</li>`; }).join('')}</ul>` : `<h2>Prepositions</h2><p>None. This case never follows a preposition.</p>`}<h2>Watch out</h2><p>${esc(c.trap)}</p></div>
+  <div class="prose"><p class="lead">${esc(c.idea)}</p><p>${esc(c.inClass)}</p><h2>When you use it</h2>${caseUses(c)}${c.preps.length ? `<h2>Prepositions</h2><ul class="preps">${c.preps.map(p => { const m = p.match(/^(.*?) \((.*)\)$/); return `<li><b lang="cs">${esc(m[1])}</b> ${esc(m[2])}</li>`; }).join('')}</ul>` : `<h2>Prepositions</h2><p>None. This case never follows a preposition.</p>`}<h2>Watch out</h2><p>${esc(c.trap)}</p></div>${caseStudy(c)}
   <div class="row"><button class="btn" data-d="mixed">Practise: mixed</button>${n === 5 ? '' : '<button class="btn quiet" data-st>Step by step</button><button class="btn quiet" data-d="easy">Easy</button><button class="btn quiet" data-d="hard">Hard</button>'}</div>
   <h2>In the present, past and future</h2><p>Fill each gap, then check.</p>
   <form class="fill" id="ex"><table class="grid"><tr><td></td><th>Singular</th><th>Plural</th></tr>${['present', 'past', 'future'].map(t => `<tr><th>${t[0].toUpperCase() + t.slice(1)}</th>${['sg', 'pl'].map(s => { const k = c.ex.findIndex(e => e[0] === t && e[1] === s), e = c.ex[k], g = gap(e[2]); return `<td data-k="${k}"><p lang="cs">${g.s.split('___').map(esc).join(field('x' + k, 'blank', 'Form of ' + e[3]))}</p><small>${esc(e[3])}: ${esc(e[4])}</small><div class="fb" aria-live="polite"></div></td>`; }).join('')}</tr>`).join('')}</table><button class="btn">Check</button></form>
@@ -246,6 +256,7 @@ function casePage(n) {
   ${tb.map((t, k) => `<details class="tab" ${k ? '' : 'open'}><summary>${t.t}</summary><p>${t.note}</p><form class="fill" data-tab="${k}"><table><tr><th>Basic form</th><th>${t.one ? c.name : 'Singular'}</th>${t.one ? '' : '<th>Plural</th>'}</tr>${t.rows.map((r, j) => r[2] === null ? '' : `<tr><th><span lang="cs">${esc(r[0])}</span><small>${esc(r[1])}</small></th>${[2, 3].map(z => t.one && z === 3 ? '' : `<td>${field(`t${j}_${z}`, 'cell', r[0] + (z === 2 ? ', singular' : ', plural'))}<div class="fb" aria-live="polite"></div></td>`).join('')}</tr>`).join('')}</table><div class="row"><button class="btn">Check</button><button type="button" class="btn quiet" data-show>Show the answers</button></div></form></details>`).join('')}
   ${letterBar()}<div class="row ends">${prev ? `<a href="#/cases/${prev.n}">${prev.n}. ${prev.name}</a>` : '<span></span>'}${next ? `<a href="#/cases/${next.n}">${next.n}. ${next.name}</a>` : ''}</div>`;
   $$('[data-d]').forEach(b => b.onclick = () => { const all = caseItems(n).concat(b.dataset.d === 'easy' ? [] : pronItems().filter(x => x.c === n), b.dataset.d === 'easy' ? [] : possItems().filter(x => x.c === n)); runDrill(c.name, 'Cases', choose(b.dataset.d === 'mixed' ? all : all.filter(x => x.level === b.dataset.d), 12), '#/cases/' + n); });
+  const tg = $('[data-from]'); if (tg) tg.onchange = () => $('.changes').classList.toggle('nofrom', !tg.checked);
   const sb = $('[data-st]'); if (sb) sb.onclick = () => runDrill(c.name + ', step by step', 'Cases', choose(caseDrills(n), 6).flatMap(stepPair), '#/cases/' + n);
   const mark = (inp, fb, it) => {
     const v = gradeItem(it, inp.value); inp.disabled = true; inp.classList.add(v.ok ? (v.watch ? 'watch' : 'ok') : 'no');
@@ -310,7 +321,7 @@ function classes() {
 function route() {
   stopVoice(); stopMic(); app.classList.remove('wide'); const [, p, n] = location.hash.split('/');
   $$('header nav a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#/' + p));
-  ({ review, mistakes, speak: () => speaking(n), homework: () => n ? homeworkDay(n) : homework(), classes, words, grammar, cases: () => n ? casePage(+n) : casesPage(), skills, test: testPage, grades }[p] || home)();
+  ({ review, mistakes, speak: () => speaking(n), homework: () => n ? homeworkDay(n) : homework(), classes, words, grammar, cases: () => n ? casePage(+n) : casesPage(), study: () => n === 'cases' ? studyCases() : study(), skills, test: testPage, grades }[p] || home)();
   scrollTo(0, 0);
 }
 // Clicking the link of the page you are already on restarts it

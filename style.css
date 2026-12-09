@@ -18,6 +18,7 @@ small{font-size:.9rem;color:var(--soft);display:block;line-height:1.35}
 .lead,.intro{font-size:1.3rem;line-height:1.4}
 .prose ul{padding-left:1.2em;max-width:66ch}
 .sr{position:absolute;opacity:0;width:1px;height:1px}
+[hidden]{display:none!important}
 
 /* home */
 .hero h1{font-size:clamp(3.4rem,11vw,7.5rem);line-height:.95;font-weight:700;letter-spacing:-.04em;margin-bottom:16px}
@@ -224,3 +225,51 @@ main.wide{max-width:1560px}
  th,td{padding:8px 10px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* hints */
+.hinttext{background:var(--paper);border-left:8px solid var(--blue);padding:10px 16px;margin:12px 0 0;max-width:780px}
+.hinttext b{display:block;font-size:.9rem;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+form .row .btn{margin-top:0}
+
+/* study */
+.say{font:inherit;font-size:.8rem;line-height:1;width:28px;height:28px;padding:0;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;vertical-align:2px;margin-left:4px}
+.say:hover{border-color:var(--ink)}
+.find{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;margin:8px 0 16px}
+.find input{width:min(100%,360px)}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.jump button{font-family:inherit;font-size:1rem;background:var(--paper);padding:4px 12px;color:var(--ink);border:2px solid transparent;cursor:pointer}
+.jump button:hover{border-color:var(--ink)}
+.jump button[aria-pressed=true]{background:var(--ink);color:#fff}
+.wordtopic{scroll-margin-top:16px}
+.wordtopic h2{border-top:2px solid var(--ink);padding-top:12px}
+.wordlist{list-style:none;padding:0;margin:0}
+.wordlist li{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:4px 32px;padding:16px 0;border-bottom:1px solid var(--line)}
+.wordlist p{margin:0 0 6px}
+.wordlist .w b{font-size:1.4rem;font-weight:600}
+.wordlist .en{color:var(--soft)}
+.wordlist .ex{background:var(--paper);padding:8px 14px;margin-top:8px}
+.wordlist .note{font-size:1rem;color:var(--soft)}
+.hl{background:color-mix(in srgb,var(--c,var(--yellow)) 30%,#fff);font-weight:600;padding:0 3px}
+@media (max-width:700px){.wordlist li{grid-template-columns:1fr}}
+
+/* case uses and change tables */
+.uses{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;max-width:none;margin:8px 0 12px}
+.uses>div{background:var(--paper);padding:14px 18px;border-top:6px solid var(--c)}
+.uses h3{font-size:1.1rem;font-weight:600;margin:0 0 6px}
+.uses ul{list-style:none;padding:0;margin:0}
+.uses li{padding:6px 0;border-top:1px solid var(--ground)}
+.uses li:first-child{border:0}
+.scroll{overflow-x:auto;margin:8px 0}
+table.change{min-width:720px}
+table.change thead th{background:var(--c);color:var(--fg);vertical-align:bottom}
+table.change tbody th{background:color-mix(in srgb,var(--c) 18%,#fff);width:150px}
+table.change tbody th b{font-size:1.3rem}
+table.change td{border-left:1px solid var(--line);line-height:1.6;white-space:nowrap}
+table.change td b{color:var(--blue);font-weight:700}
+table.change .from{color:var(--soft);font-size:.95rem}
+.nofrom .from{display:none}
+table.pron{min-width:860px}
+table.pron tbody th{width:170px}
+table.pron td.x{background:linear-gradient(to top right,transparent calc(50% - 1px),var(--line) 50%,transparent calc(50% + 1px)),linear-gradient(to bottom right,transparent calc(50% - 1px),var(--line) 50%,transparent calc(50% + 1px))}
+.foot{font-size:1rem;color:var(--soft)}
+.toggle{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;cursor:pointer}
