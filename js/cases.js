@@ -9,13 +9,13 @@ const CASES = [
 {n:2,name:'Genitive',cz:'koho? čeho?',q:'of whom? of what?',color:'#cf2f27',fg:'#fff',inClass:'Learned in class.',
  idea:'Belonging, amounts and "from". Often it is the English word "of".',
  use:['Possession: auto bratra (my brother\'s car)','After amounts: hodně, málo, pět and more, kilo, lžíce','After něco and nic: něco nového','Dates: prvního prosince','Verbs: bát se, ptát se, všimnout si, vážit si, zúčastnit se'],
- preps:['bez (without)','do (to, into)','z / ze (from, out of)','od (from, since)','u (at, near)','vedle (next to)','kolem (around)','blízko (near)','kromě (except)','podle (according to)','během (during)'],
+ preps:['bez (without)','do (to, into)','z / ze (from, out of)','od (from, since)','u (at, near)','vedle (next to)','kolem (around)','blízko (near)','kromě (except)','podle (according to)','během (during)','včetně (including)','uprostřed (in the middle of)'],
  trap:'Feminine plural nouns in -a and neuter nouns in -o drop the ending: pět žen, pět měst. From 1 to 4 you do not use it: dva domy, but pět domů.',
  ex:[['present','sg','Bojím se {učitele}.','učitel','I am afraid of the teacher.'],['past','sg','Včera jsem šel do {školy}.','škola','Yesterday I went to school.'],['future','sg','Zítra se sejdeme u {divadla}.','divadlo','Tomorrow we will meet at the theatre.'],['present','pl','Mám pět {sester}.','sestra','I have five sisters.'],['past','pl','Koupil jsem kilo {jablek}.','jablko','I bought a kilo of apples.'],['future','pl','Zeptám se {studentů}.','student','I will ask the students.']]},
 {n:3,name:'Dative',cz:'komu? čemu?',q:'to whom? to what?',color:'#f3b61f',fg:'#1a1d33',inClass:'Singular learned in class. Plural still to come.',
  idea:'The receiver: the person you give, write, say or help to.',
  use:['The person who receives: Dám to bratrovi','Verbs: volat, pomáhat, rozumět, věřit, smát se, děkovat','Likes and feelings: líbí se mi, chutná mi, je mi špatně','Age: Je mu 14 let'],
- preps:['k / ke (to, towards)','kvůli (because of)','díky (thanks to)','proti (against)','naproti (opposite)'],
+ preps:['k / ke (to, towards)','kvůli (because of)','díky (thanks to)','proti (against)','naproti (opposite)','vzhledem k (given, considering)','směrem k (towards)'],
  trap:'Feminine -ka softens to -ce: babička, babičce. Men and animals usually take -ovi: bratrovi.',
  ex:[['present','sg','Pomáhám {sestře}.','sestra','I am helping my sister.'],['past','sg','Včera jsem zavolal {bratrovi|bratru}.','bratr','Yesterday I called my brother.'],['future','sg','Zítra půjdu k {lékaři|lékařovi}.','lékař','Tomorrow I will go to the doctor.'],['present','pl','Pomáhám {kamarádům}.','kamarád','I am helping my friends.'],['past','pl','Napsal jsem {sestrám}.','sestra','I wrote to my sisters.'],['future','pl','Zítra zavolám {učitelům}.','učitel','Tomorrow I will call the teachers.']]},
 {n:4,name:'Accusative',cz:'koho? co?',q:'whom? what?',color:'#1769b5',fg:'#fff',inClass:'Learned in class.',
@@ -30,7 +30,7 @@ const CASES = [
  preps:[],
  trap:'Women: -a becomes -o (Jano), and -e stays (Lucie). Men: hard consonant adds -e (Maxime), soft adds -i (Alexeji), k, h, ch, g add -u (Marku). The plural is the same as the nominative.',
  ex:[['present','sg','Ahoj, {Jano}, jak se máš?','Jana','Hi Jana, how are you?'],['past','sg','{Maxime}, kde jsi byl včera?','Maxim','Maxim, where were you yesterday?'],['future','sg','{Marku}, půjdeš zítra do kina?','Marek','Marek, will you go to the cinema tomorrow?'],['present','pl','{Studenti}, jak se máte?','student','Students, how are you?'],['past','pl','{Sestry}, kde jste byly?','sestra','Sisters, where were you?'],['future','pl','{Kolegové}, kdy přijdete?','kolega','Colleagues, when will you come?']]},
-{n:6,name:'Locative',cz:'o kom? o čem?',q:'about whom? where?',color:'#178060',fg:'#fff',inClass:'Singular learned in class. Plural still to come.',
+{n:6,name:'Locative',cz:'o kom? o čem?',q:'about whom? where?',color:'#178060',fg:'#fff',inClass:'Learned in class. Plural: 10. 12.',
  idea:'Where something is, and what you talk about. It never appears without a preposition.',
  use:['Location with v and na: Jsem ve škole, čekám na zastávce','Topics with o: mluvit o, psát o, číst o','Months: v lednu, v červenci','After doing something, with po: po obědě'],
  preps:['v / ve (in: where?)','na (on, at: where?)','o (about)','po (after, around)','při (during, by)'],
@@ -108,7 +108,7 @@ const PRON_DRILL = [
 [7,'Petr stojí za ___.',['mnou','tebou','ním','ní','námi','vámi','nimi'],'Za (behind) takes the instrumental.'],
 ];
 // Preposition drills: [preposition, meaning, case]
-const PREPS = [['bez','without',2],['do','to, into',2],['od','from, since',2],['z / ze','from, out of',2],['u','at, near',2],['vedle','next to',2],['kolem','around',2],['kromě','except',2],['blízko','near',2],['k / ke','towards, to a person',3],['kvůli','because of',3],['díky','thanks to',3],['naproti','opposite',3],['pro','for',4],['přes','across',4],['na','where to? (jdu na…)',4],['za','in some time (za týden)',4],['v','on a day (v neděli)',4],['o','take care of (starat se o)',4],['na','where? (jsem na…)',6],['v / ve','where? (jsem v…)',6],['o','talk about (mluvit o)',6],['po','after (po obědě)',6],['s / se','together with',7],['před','where? in front of',7],['nad','where? above',7],['pod','where? under',7],['mezi','where? between',7],['za','where? behind',7]];
+const PREPS = [['bez','without',2],['do','to, into',2],['od','from, since',2],['z / ze','from, out of',2],['u','at, near',2],['vedle','next to',2],['kolem','around',2],['kromě','except',2],['blízko','near',2],['včetně','including',2],['uprostřed','in the middle of',2],['během','during',2],['k / ke','towards, to a person',3],['kvůli','because of',3],['díky','thanks to',3],['naproti','opposite',3],['proti','against',3],['vzhledem k','given, considering',3],['pro','for',4],['přes','across',4],['na','where to? (jdu na…)',4],['za','in some time (za týden)',4],['v','on a day (v neděli)',4],['o','take care of (starat se o)',4],['na','where? (jsem na…)',6],['v / ve','where? (jsem v…)',6],['o','talk about (mluvit o)',6],['po','after (po obědě)',6],['s / se','together with',7],['před','where? in front of',7],['nad','where? above',7],['pod','where? under',7],['mezi','where? between',7],['za','where? behind',7]];
 // Phrases for the drill generator
 const PHRASES = [
 {adj:'mlad',h:1,g:'Ma',soft:'mladí',noun:NOUNS[0],kind:'person'},{adj:'dobr',h:1,g:'Ma',soft:'dobří',noun:NOUNS[1],kind:'person'},{adj:'nov',h:1,g:'Ma',soft:'noví',noun:NOUNS[2],kind:'person'},{adj:'hezk',h:1,g:'F',noun:SISTER,kind:'person'},

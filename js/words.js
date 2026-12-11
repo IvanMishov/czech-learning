@@ -1,7 +1,7 @@
 // Words from the class doc. Line format: czech / variant = english / variant | note
 // "# Topic @ dates" starts a topic. Add new lessons here.
 const WORDS_SRC = `
-# First days @ 5.–9. 10.
+# First days @ 5. 10.–11. 12.
 nebo = or
 zaměstnání = job / occupation / employment | Neuter, ending in -í.
 silný = strong
@@ -24,7 +24,7 @@ zajímat se o = be interested in | O + accusative.
 poslouchat = listen / listen to | Takes the accusative, with no preposition.
 půjčovat = lend / borrow
 jedináček = only child
-# Family @ 8.–16. 10.
+# Family @ 8. 10.–7. 12.
 rodina = family
 manžel = husband
 dcera = daughter
@@ -45,7 +45,7 @@ sourozenci = siblings / brothers and sisters
 rodiče = parents
 prarodiče = grandparents
 důchodce = pensioner / retiree | A woman is důchodkyně.
-# Home @ 12.–13. 10.
+# Home @ 12. 10.–7. 12.
 skříň = wardrobe / cupboard / closet | Feminine.
 křeslo = armchair
 postel = bed | Feminine, though it ends in a consonant.
@@ -58,7 +58,7 @@ stůl = table / desk | Genitive: stolu.
 dveře = door / doors | Always plural: Vzadu jsou dveře.
 zrcadlo = mirror
 pohovka / gauč = sofa / couch
-# Daily routine @ 13.–22. 10.
+# Daily routine @ October–December
 vstávat = get up
 snídat = have breakfast / eat breakfast
 obědvat = have lunch / eat lunch
@@ -77,7 +77,7 @@ půlnoc = midnight
 odpoledne = in the afternoon / afternoon
 housle = violin | Always plural: hrát na housle.
 šachy = chess
-# Shopping and clothes @ 19.–27. 10.
+# Shopping and clothes @ October–December
 nákupní vozík = shopping trolley / shopping cart / trolley
 pokladna = cash desk / checkout / till
 zboží = goods / merchandise
@@ -99,7 +99,7 @@ hračkářství = toy shop / toy store
 čepice = cap / hat
 oblečení = clothes / clothing
 levnější = cheaper
-# Food and restaurant @ 3.–20. 11.
+# Food and restaurant @ October–December
 jídelní lístek = menu
 nápojový lístek = drinks menu / drink menu
 lžíce = spoon / tablespoon
@@ -122,7 +122,7 @@ hlad = hunger
 ochutnat = taste / try
 řízek = schnitzel
 kaše = porridge / mash / purée / puree | Bramborová kaše = mashed potatoes.
-# Town and directions @ 23. 10.–18. 11.
+# Town and directions @ October–December
 letiště = airport
 nemocnice = hospital
 divadlo = theatre / theater
@@ -136,7 +136,7 @@ posilovna = gym
 výtah = lift / elevator
 vystoupit = get off / get out
 výlet = trip
-# Post and bank @ 23.–26. 11.
+# Post and bank @ 23. 11.–4. 12.
 dopis = letter
 balík = parcel / package
 doporučený dopis = registered letter
@@ -153,7 +153,7 @@ půjčka = loan
 měsíční splátka = monthly payment / monthly instalment / monthly installment
 úroková sazba = interest rate
 nabídka = offer
-# Health @ 25. 11.–2. 12.
+# Health @ 25. 11.–7. 12.
 záda = back | Neuter plural: Bolí mě záda.
 lékař = doctor
 zubař = dentist
@@ -169,7 +169,7 @@ nemoc = illness / disease / sickness
 zdraví = health
 nemocný = ill / sick
 soustředit se na = concentrate on / focus on
-# Feelings and verbs @ 24. 11.–4. 12.
+# Feelings and verbs @ October–December
 bát se = be afraid / fear | Takes the genitive: bojím se tmy.
 smát se = laugh | Takes the dative: smát se vtipu.
 usmívat se = smile
@@ -188,7 +188,7 @@ okamžik / chvíle = moment / while
 souhlasit = agree
 rozejít se = break up / split up
 pokuta = fine / penalty
-# Travel and weather @ 4.–8. 12.
+# Travel and weather @ 23. 11.–11. 12.
 ubytování = accommodation
 ubytovna = workers' hostel / hostel / lodging house
 kolej = student dormitory / dormitory / dorm
@@ -211,7 +211,7 @@ blesk = lightning
 hrom = thunder
 deštník = umbrella
 vrtulník = helicopter
-# Booking and holidays @ 9.–10. 12.
+# Booking and holidays @ 17. 11.–10. 12.
 pocitová teplota = feels-like temperature / apparent temperature
 záloha = deposit / advance payment | Also kauce.
 doplatit = pay the rest / pay the balance

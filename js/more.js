@@ -69,7 +69,7 @@ function mistakes() {
 }
 
 // ---------- practise a class ----------
-const CLASS_TOPICS = [[/vocative/i, 'c:5'], [/accusative/i, 'g:Accusative', 'c:4'], [/genitive plural/i, 'g:Genitive plural'], [/genitive|amounts|belonging/i, 'g:Genitive', 'c:2'], [/locative/i, 'g:Locative', 'c:6'], [/dative/i, 'g:Dative', 'c:3'], [/instrumental/i, 'g:Instrumental', 'c:7'], [/nominative plural/i, 'g:Plural people'], [/possessive/i, 'g:Possessives'], [/pronoun/i, 'g:Pronouns'], [/aspect/i, 'g:Aspect'], [/prefix/i, 'g:Aspect', 'g:Verb prefixes'], [/future/i, 'g:Future'], [/\bpast\b/i, 'g:Past'], [/modal/i, 'g:Modal verbs'], [/verb groups|verbs in|být|motion/i, 'g:Present tense'], [/liking|rád/i, 'g:Like: rád, líbí se, chutná'], [/time\b|dates|ordinal|numbers|when\?/i, 'g:Dates and time'], [/kdy/i, 'g:kdy or když'], [/do or na|do, na/i, 'g:Where to: do, na, k'], [/something|some, any/i, 'g:Negatives'], [/second position/i, 'g:Word order'], [/adverb/i, 'g:Adjective or adverb'], [/family|relatives/i, 'w:Family'], [/room/i, 'w:Home'], [/routine/i, 'w:Daily routine'], [/shop|clothes|colours/i, 'w:Shopping and clothes'], [/food|restaurant|cuisine/i, 'w:Food and restaurant'], [/the way|where\?/i, 'w:Town and directions'], [/post office|bank/i, 'w:Post and bank'], [/doctor|health|body/i, 'w:Health'], [/travel|ticket|weather|holiday|hotel/i, 'w:Travel and weather'], [/opinion/i, 'w:Feelings and verbs'], [/introductions|adjectives,|opposites|jobs/i, 'w:First days']];
+const CLASS_TOPICS = [[/vocative/i, 'c:5'], [/accusative/i, 'g:Accusative', 'c:4'], [/genitive plural/i, 'g:Genitive plural'], [/genitive|amounts|belonging/i, 'g:Genitive', 'c:2'], [/locative/i, 'g:Locative', 'c:6'], [/dative/i, 'g:Dative', 'c:3'], [/instrumental/i, 'g:Instrumental', 'c:7'], [/nominative plural/i, 'g:Plural people'], [/possessive/i, 'g:Possessives'], [/pronoun/i, 'g:Pronouns'], [/aspect/i, 'g:Aspect'], [/prefix/i, 'g:Aspect', 'g:Verb prefixes'], [/future/i, 'g:Future'], [/\bpast\b/i, 'g:Past'], [/modal/i, 'g:Modal verbs'], [/verb groups|verbs in|být|motion/i, 'g:Present tense'], [/liking|rád/i, 'g:Like: rád, líbí se, chutná'], [/time\b|dates|ordinal|numbers|when\?/i, 'g:Dates and time'], [/kdy/i, 'g:kdy or když'], [/do or na|do, na/i, 'g:Where to: do, na, k'], [/something|some, any/i, 'g:Negatives'], [/second position/i, 'g:Word order'], [/adverb/i, 'g:Adjective or adverb'], [/proto/i, 'g:Protože or proto'], [/locative plural/i, 'g:Locative plural'], [/motion/i, 'g:Motion verbs: now or often'], [/holidays, nominative|instrumental, travel/i, 'g:Where is it: pod, nad, za, před'], [/locative pronouns/i, 'g:Locative pronouns'], [/instrumental pronouns/i, 'g:Instrumental pronouns'], [/dative/i, 'g:Dative pronouns'], [/family|relatives/i, 'w:Family'], [/room/i, 'w:Home'], [/routine/i, 'w:Daily routine'], [/shop|clothes|colours/i, 'w:Shopping and clothes'], [/food|restaurant|cuisine/i, 'w:Food and restaurant'], [/the way|where\?/i, 'w:Town and directions'], [/post office|bank/i, 'w:Post and bank'], [/doctor|health|body/i, 'w:Health'], [/travel|ticket|weather|holiday|hotel/i, 'w:Travel and weather'], [/opinion/i, 'w:Feelings and verbs'], [/introductions|adjectives,|opposites|jobs/i, 'w:First days']];
 function practice(code) {
   const k = code.slice(0, code.indexOf(':')), v = code.slice(code.indexOf(':') + 1);
   if (k === 'g') return ALL_GRAMMAR.filter(g => g[0] === v).map(grammarItem);
@@ -81,9 +81,16 @@ const mixed = (codes, n) => unique(codes.flatMap(c => choose(unique(choose(pract
 function classItems(date) {
   const at = CLASSES.findIndex(c => c[0] === date), [, title, sum, notes] = CLASSES[at];
   const near = [...CLASSES.slice(Math.max(0, at - 3), at), ...CLASSES.slice(at + 1, at + 4)].flatMap(c => c[3]);
-  const ns = shuffle(notes).slice(0, 5).map(([cz, en]) => {
-    const wrong = [...new Set(shuffle([...notes, ...near]).map(x => x[1]).filter(e => e !== en))].slice(0, 3);
-    return { id: `n:${date}:${cz}`, skill: 'Classes', topic: title, kind: 'choice', mode: 'cz', level: 'easy', pts: 1, q: 'Which explanation fits?', big: cz, a: [en], o: shuffle([en, ...wrong]), why: `“${cz}”: ${en}` };
+  // Short lines from the full notes; a line that repeats the Czech would give the answer away
+  const ok = ([cz, en]) => cz.length < 75 && en.length < 80 && en.length > 2 && !/[✓✗]/.test(cz) && !(en.match(/\p{L}{3,}/gu) || []).some(w => cz.toLowerCase().includes(w.toLowerCase()));
+  const all = (CLASS_NOTES[date] || []).flatMap(s => s[1]).filter(x => ok(x) && !notes.some(n => n[0] === x[0]));
+  // Wrong options must not mean the same as the answer, and should be about as long
+  const ws = e => new Set(e.toLowerCase().match(/\p{L}{4,}/gu) || []);
+  const alike = (a, b) => { const x = ws(a), y = ws(b), same = [...x].filter(w => y.has(w)).length; return a.includes(b) || b.includes(a) || same > 1 || (same && same >= Math.min(x.size, y.size) / 2); };
+  const ns = [...shuffle(notes).slice(0, 4), ...shuffle(all).slice(0, 8)].map(([cz, en]) => {
+    const wrong = [...new Set(shuffle([...notes, ...all, ...near]).map(x => x[1]).filter(e => !alike(e, en)))].sort((a, b) => Math.abs(a.length - en.length) - Math.abs(b.length - en.length)).slice(0, 8);
+    const picked = shuffle(wrong).slice(0, 3);
+    return { id: `n:${date}:${cz}`, skill: 'Classes', topic: title, kind: 'choice', mode: 'cz', level: 'easy', pts: 1, q: 'Which explanation fits?', big: cz, a: [en], o: shuffle([en, ...picked]), why: `“${cz}”: ${en}` };
   });
   const codes = [...new Set(CLASS_TOPICS.filter(([re]) => re.test(title + ' ' + sum)).flatMap(x => x.slice(1)))];
   return [...ns, ...(codes.length ? shuffle(mixed(codes, 7)) : [])];

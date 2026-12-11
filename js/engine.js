@@ -90,7 +90,7 @@ function wordItem(w, dir) {
   const base = { word: true, skill: 'Words', topic: w.topic };
   if (dir === 'choice') {
     const bad = w2 => w2.en.some(e => w.en.includes(e));
-    const pool = shuffle(WORDS.filter(v => v !== w && v.topic === w.topic && !bad(v))).slice(0, 3);
+    const pool = shuffle(WORDS.filter(v => v !== w && v.topic === w.topic && !bad(v))).filter((v, i, a) => a.findIndex(u => u.en[0] === v.en[0]) === i).slice(0, 3);
     return { ...base, id: 'wc:' + w.cz[0], kind: 'choice', mode: 'en', level: 'easy', pts: 1, big: w.cz[0], q: 'What does this mean?', a: [w.en[0]], o: shuffle([w.en[0], ...pool.map(p => p.en[0])]), why: `“${w.cz[0]}” means ${w.en[0]}. ${w.note}`.trim() };
   }
   if (dir === 'en') return { ...base, id: 'we:' + w.cz[0], kind: 'type', mode: 'en', level: 'easy', pts: 1, big: w.cz[0], q: 'Write it in English.', a: w.en, why: `“${w.cz[0]}” means ${w.en.join(' or ')}. ${w.note}`.trim() };
