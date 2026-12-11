@@ -376,4 +376,15 @@ const CLASS_LINKS = {
    "https://learningapps.org/watch?v=pc51z02i220"
   ]
  ]
+,
+ "2026-12-10": [
+  [
+   "lokál plurálu",
+   "https://wordwall.net/resource/111740498/lok%C3%A1l-plur%C3%A1lu"
+  ],
+  [
+   "slovesa pohybu prefixy se",
+   "https://wordwall.net/cs/resource/11540127/%C4%8De%C5%A1tina-pro-cizince/slovesa-pohybu-prefixy-se"
+  ]
+ ]
 };

@@ -211,6 +211,20 @@ blesk = lightning
 hrom = thunder
 deštník = umbrella
 vrtulník = helicopter
+# Booking and holidays @ 9.–10. 12.
+pocitová teplota = feels-like temperature / apparent temperature
+záloha = deposit / advance payment | Also kauce.
+doplatit = pay the rest / pay the balance
+zarezervovat = book / reserve | Zarezervoval jsem si pokoj.
+plná penze = full board
+výhled = view
+výhodný = good value / favourable / advantageous
+ušetřit = save money / save
+skandál = scandal
+aféra = affair / scandal
+migrant = migrant
+přicházet = come / arrive on foot | Imperfective of přijít.
+přijíždět = arrive by vehicle / come by transport | Imperfective of přijet.
 `;
 const WORDS = [], WORD_TOPICS = [];
 { let t;

@@ -237,6 +237,19 @@ děkovat | Říct někomu „děkuju“, protože mi pomohl nebo mi něco dal. |
 gratulovat | Říct někomu „Všechno nejlepší!“ nebo „Dobrá práce!“. | To say happy birthday or well done. | *Gratuluju* ti k narozeninám! | Happy birthday to you!
 Všechno nejlepší! | Říkáme to k narozeninám. | What you say on someone's birthday. | *Všechno nejlepší*, Jano! | Happy birthday, Jana!
 Na zdraví! | Říkáme to, když spolu pijeme. | What you say when you raise a glass. | Tak *na zdraví*! | Well, cheers!
+pocitová teplota | Teplota, kterou cítím na těle, ne ta na teploměru. | The temperature you feel, which can differ from the thermometer. | Je minus pět, ale *pocitová teplota* je minus dvanáct. | It is minus five, but it feels like minus twelve.
+záloha | Část peněz, kterou platím předem. | Part of the price paid in advance. | Zaplatil jsem *zálohu* za pokoj. | I paid a deposit for the room.
+doplatit | Zaplatit zbytek ceny. | To pay what is still owed. | Zbytek *doplatím* v hotelu. | I will pay the rest at the hotel.
+zarezervovat | Domluvit si předem pokoj, stůl nebo lístek. | To arrange a room, table or ticket in advance. | Chci si *zarezervovat* pokoj na dva dny. | I want to book a room for two days.
+plná penze | Hotel dává snídani, oběd i večeři. | The hotel gives breakfast, lunch and dinner. | Máme *plnou penzi*. | We have full board.
+výhled | To, co vidím z okna nebo z místa. | What you can see from a place. | Pokoj má *výhled* na moře. | The room has a view of the sea.
+výhodný | Dobrý za málo peněz. | Good for the price; worth it. | To je *výhodná* nabídka. | That is a good-value offer.
+ušetřit | Nevydat peníze a nechat si je. | To keep money instead of spending it. | Chci *ušetřit* na dovolenou. | I want to save for a holiday.
+skandál | Událost, o které všichni mluví, protože je špatná. | A bad event everyone talks about. | Noviny píšou o *skandálu*. | The papers write about a scandal.
+aféra | Politický nebo veřejný skandál. | A public scandal, often political. | Ministr měl *aféru*. | The minister had an affair (scandal).
+migrant | Člověk, který se stěhuje do jiné země. | A person who moves to another country. | Mluvíme o *migrantech*. | We are talking about migrants.
+přicházet | Opakovaně přijít pěšky. | To arrive on foot, again and again. | Každý den *přicházím* do školy v sedm. | I arrive at school at seven every day.
+přijíždět | Opakovaně přijet dopravou. | To arrive by vehicle, again and again. | Vlak *přijíždí* v pět. | The train arrives at five.
 `;
 const STUDY = {};
 for (const l of STUDY_SRC.trim().split('\n')) { const [k, cz, en, ex, exEn] = l.split(' | '); STUDY[k] = { cz, en, ex, exEn }; }

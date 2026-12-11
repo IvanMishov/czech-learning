@@ -13,6 +13,18 @@ const W4 = 'The accusative: feminine -a becomes -u and -e becomes -i; masculine 
 const W2 = 'The genitive singular: -a or -u for masculine, -y or -e for feminine, -a for neuter. Adjectives take -ého or -é.';
 const WP = 'The past: -l, -la, -lo, -li, matching the subject, plus jsem, jsi, jsme or jste for I, you, we.';
 const HOMEWORK = [
+['2026-12-11', [
+  Link('Verb prefixes and verbs of motion', 'ww:cs/resource/72786764/čeština-pro-cizince/prefixy-slovesa-pohybu'),
+  Write('Write the imperfective forms of these verbs, each in a sentence with já: přijít (přicházet) and přijet (přijíždět).', 2, 'Já přicházím domů v šest. Já přijíždím do Prahy vlakem.', [['přicházím'], ['přijíždím']]),
+  Link('A small reminder of the locative singular', 'ww:cs/resource/16722381/lokál-sg'),
+  Book('U', 463, '2c', 'Locative singular and plural: complete the exercise.', [], W6),
+  Drill('Extra practice: locative', 'c:6', 'g:Locative')]],
+['2026-12-10', [
+  Book('U', 460, '1b', 'Nominative plural of masculine people. Check your answers with the key!', 'U460/1b'),
+  Book('U', 432, '1', 'Conjugate the travel verbs.'),
+  Book('U', 438, '1a, 2a, 4, 5, 6, 7a, 7b, 8', 'Christmas: read the texts and do exercises 1a, 2a, 4, 5, 6, 7a, 7b and 8 on pages 438–440.'),
+  Link('Christmas card ideas', 'https://www.prodeticokoliv.cz/vanocni-prani-text/'),
+  Drill('Extra practice: plural of people', 'g:Plural people')]],
 ['2026-12-09', [
   Book('PS', 127, '3', 'Plural of people: put the word into the nominative plural. The task continues on page 128.', 'PS127/3'),
   Write('Describe the picture: 2 sentences about what is there, and 2 about what was there. Lucie’s own picture is attached in Classroom; the room in Skills, Speaking works for practice.', 4, 'Ve třídě je jeden učitel. Ve třídě byl jeden učitel.', [['je', 'jsou'], ['byl', 'byla', 'bylo', 'byli', 'byly']]),
