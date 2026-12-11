@@ -225,7 +225,7 @@ aféra = affair / scandal
 migrant = migrant
 přicházet = come / arrive on foot | Imperfective of přijít.
 přijíždět = arrive by vehicle / come by transport | Imperfective of přijet.
-# Verb prefixes @ 10. 12.
+# Verb prefixes @ 10.–11. 12.
 projít = walk through / pass through | Prefix pro- = through. Projet by vehicle.
 obejít = walk around / go around | Prefix ob- = around. Objet by vehicle.
 vejít = walk in / enter | Prefix v- = in. Vjet by vehicle; vejít dovnitř.
@@ -233,6 +233,11 @@ vyjít = walk out / go out / come out | Prefix vy- = out. Also up: vyjet nahoru.
 dojít = reach / get to / walk as far as | Prefix do- = all the way to the goal.
 sejít se = meet / come together | Prefix s- se. Sejít also means go down.
 sjet = go down by vehicle / drive down | Prefix s- = down: sjet dolů.
+zahnout = turn | Zahnout doprava, doleva.
+omylem = by mistake / accidentally
+hranice = border
+eskalátor = escalator
+sál = hall / auditorium
 `;
 const WORDS = [], WORD_TOPICS = [];
 { let t;

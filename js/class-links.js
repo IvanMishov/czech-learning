@@ -6,6 +6,12 @@ const CLASS_LINKS = {
    "https://wordwall.net/cs/resource/22719223/sloveso-b%C3%BDt"
   ]
  ],
+ "2026-10-06": [
+  [
+   "seznam rodných jmen v Česku",
+   "https://cs.wikipedia.org/wiki/Seznam_rodn%C3%BDch_jmen_v_%C4%8Cesku"
+  ]
+ ],
  "2026-10-07": [
   [
    "adjektivum",
@@ -30,6 +36,10 @@ const CLASS_LINKS = {
   [
    "l1 ten ta to",
    "https://wordwall.net/resource/22920018/%C4%8De%C5%A1tina-pro-cizince/l1-ten-ta-to"
+  ],
+  [
+   "kostka (dice)",
+   "https://cs.piliapp.com/random/dice/"
   ]
  ],
  "2026-10-13": [
@@ -46,6 +56,10 @@ const CLASS_LINKS = {
   [
    "rodina",
    "https://wordwall.net/cs/resource/19890056/rodina"
+  ],
+  [
+   "barvy a věci v pokoji, spojovačka",
+   "https://www.educaplay.com/learning-resources/19970093-cesky_aktivn_barevne_v_ci_v_pokoji_spojovacka.html"
   ]
  ],
  "2026-10-15": [
@@ -304,6 +318,10 @@ const CLASS_LINKS = {
   [
    "lokál singuláru opakování",
    "https://wordwall.net/cs/resource/91614069/lok%C3%A1l-singul%C3%A1ru-opakov%C3%A1n%C3%AD"
+  ],
+  [
+   "bankovní účty",
+   "https://www.fio.cz/bankovni-sluzby/bankovni-ucty"
   ]
  ],
  "2026-11-25": [
@@ -375,8 +393,7 @@ const CLASS_LINKS = {
    "nákup jízdenek",
    "https://learningapps.org/watch?v=pc51z02i220"
   ]
- ]
-,
+ ],
  "2026-12-10": [
   [
    "lokál plurálu",
@@ -385,6 +402,12 @@ const CLASS_LINKS = {
   [
    "slovesa pohybu prefixy se",
    "https://wordwall.net/cs/resource/11540127/%C4%8De%C5%A1tina-pro-cizince/slovesa-pohybu-prefixy-se"
+  ]
+ ],
+ "2026-12-11": [
+  [
+   "kvíz slovesa pohybu prefixy se",
+   "https://wordwall.net/cs/resource/11540605/%C4%8De%C5%A1tina-pro-cizince/kv%C3%ADz-slovesa-pohybu-prefixy-se"
   ]
  ]
 };

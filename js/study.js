@@ -257,6 +257,11 @@ vyjít | Jít ven z místa. Taky jít nahoru. | To walk out of a place. Also to 
 dojít | Jít až do cíle. | To walk until you arrive at the goal. | Do školy *dojdu* za deset minut. | I will get to school in ten minutes.
 sejít se | Dvě nebo více osob přijdou na stejné místo. | Two or more people come to the same place. | *Sejdeme se* před kinem. | We will meet in front of the cinema.
 sjet | Jet dolů, třeba z kopce. | To drive down, for example down a hill. | Auto *sjelo* z kopce. | The car went down the hill.
+zahnout | Jít nebo jet doprava nebo doleva, ne rovně. | To go right or left, not straight on. | Na náměstí *zahnu* doprava. | At the square I will turn right.
+omylem | Když uděláme něco, co nebyl plán. | When we do something we did not plan to do. | *Omylem* jsem rozbil skleničku. | I broke a glass by mistake.
+hranice | Místo, kde končí jeden stát a začíná druhý. | The place where one country ends and another begins. | Vlak přejíždí *hranici*. | The train is crossing the border.
+eskalátor | Schody, které jedou nahoru nebo dolů. | Stairs that move up or down. | V metru jedeme po *eskalátoru*. | In the underground we go on the escalator.
+sál | Velká místnost, třeba v kině nebo v divadle. | A big room, for example in a cinema or theatre. | Vcházím do *sálu* a hledám svoje místo. | I enter the hall and look for my seat.
 `;
 const STUDY = {};
 for (const l of STUDY_SRC.trim().split('\n')) { const [k, cz, en, ex, exEn] = l.split(' | '); STUDY[k] = { cz, en, ex, exEn }; }

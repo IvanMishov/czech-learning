@@ -162,6 +162,11 @@ input.ok{border-color:var(--green)!important}input.watch{border-color:var(--yell
 .log dl div{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;padding:10px 18px;border-bottom:1px solid var(--line)}
 .log dl div:last-child{border:0}
 .log dt{font-weight:600}.log dd{margin:0}
+.notes{margin:16px 0}
+.notes summary{font-size:1.2rem;font-weight:600;cursor:pointer;padding:6px 0}
+.notes summary span{font-size:1rem;font-weight:400;color:var(--soft);margin-left:6px}
+.notes h3{margin:26px 0 8px;font-size:1.2rem}
+.notes dl{margin:0}
 .links{font-size:1rem}
 
 /* review, mistakes, speaking */
