@@ -250,6 +250,13 @@ aféra | Politický nebo veřejný skandál. | A public scandal, often political
 migrant | Člověk, který se stěhuje do jiné země. | A person who moves to another country. | Mluvíme o *migrantech*. | We are talking about migrants.
 přicházet | Opakovaně přijít pěšky. | To arrive on foot, again and again. | Každý den *přicházím* do školy v sedm. | I arrive at school at seven every day.
 přijíždět | Opakovaně přijet dopravou. | To arrive by vehicle, again and again. | Vlak *přijíždí* v pět. | The train arrives at five.
+projít | Jít skrz něco, třeba tunel nebo les. | To walk through something, such as a tunnel. | *Projdeme* parkem. | We will walk through the park.
+obejít | Jít kolem překážky, třeba kolem kaluže. | To walk around an obstacle, such as a puddle. | *Obejdu* kaluž. | I will walk around the puddle.
+vejít | Jít dovnitř, třeba do domu nebo do dveří. | To walk into a place. | *Vejděte* dovnitř, prosím. | Please come in.
+vyjít | Jít ven z místa. Taky jít nahoru. | To walk out of a place. Also to go up. | *Vyšel* z domu v sedm. | He left the house at seven.
+dojít | Jít až do cíle. | To walk until you arrive at the goal. | Do školy *dojdu* za deset minut. | I will get to school in ten minutes.
+sejít se | Dvě nebo více osob přijdou na stejné místo. | Two or more people come to the same place. | *Sejdeme se* před kinem. | We will meet in front of the cinema.
+sjet | Jet dolů, třeba z kopce. | To drive down, for example down a hill. | Auto *sjelo* z kopce. | The car went down the hill.
 `;
 const STUDY = {};
 for (const l of STUDY_SRC.trim().split('\n')) { const [k, cz, en, ex, exEn] = l.split(' | '); STUDY[k] = { cz, en, ex, exEn }; }

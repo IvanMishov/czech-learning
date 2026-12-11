@@ -1,6 +1,14 @@
 // Grammar questions built on class-doc sentences.
 // [topic, text with {answer|variant}, hint, reason, [wrong options]]  With options = easy; without = hard.
 const GRAMMAR = [
+['Verb prefixes','Já {přicházím} do školy pěšky každý den. (come)','přijít, imperfective','Přicházet is the imperfective of přijít: it happens again and again.',['přijdu','přijíždím','odcházím']],
+['Verb prefixes','Vlak {přijíždí} do Prahy v pět. (arrives)','přijet, imperfective','Přijíždět is the imperfective of přijet, which goes with vehicles.',['přichází','odjíždí','přijede']],
+['Verb prefixes','Chci {obejít} tu kaluž. (go around)','ob- = around','Ob- means around an obstacle: obejít.',['přejít','projít','vejít']],
+['Verb prefixes','Každé ráno {vycházím} z domu v sedm. (go out)','vy- = out','Vy- means out of a place; vyjít is its perfective.',['vcházím','odcházím','přicházím']],
+['Verb prefixes','Do hotelu jsme {vešli} ve dvě. (walked in)','v- = in','V- means into a place: vejít, vešli.',['vyšli','přešli','prošli']],
+['Verb prefixes','Ten tunel {projdeme} pěšky. (walk through)','pro- = through','Pro- means through something: projít, projdeme.',['obejdeme','přejdeme','odejdeme']],
+['Verb prefixes','Sejdeme se {před} kinem. (meet)','sejít se','Sejít se means to meet; s- se means coming together.',['přes','proti','za']],
+['Verb prefixes','Petr a Jana se {rozešli} po deseti letech. (broke up)','roz- se = apart','Roz- se means going apart: rozejít se, rozešli se.',['sešli','přešli','vešli']],
 ['Present tense','Večer {uklízím} a vařím.','uklízet, já','Verbs in -et follow the -ím pattern: uklízet, já uklízím.',['uklízám','uklízuju','uklízeju']],
 ['Present tense','Oni {studujou|studují} češtinu každý den.','studovat','Verbs in -ovat change to -uj-: oni studujou (formal: studují).'],
 ['Present tense','Já {čtu} knihu.','číst','Číst is irregular: já čtu, ty čteš.'],
