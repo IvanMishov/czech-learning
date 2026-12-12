@@ -2862,6 +2862,64 @@ Nakonec vejdu do kina a koupím si lístek. | Finally I will go into the cinema 
 V neděli vycházím z domu a dojdu na zastávku. | On Sunday I leave home and walk to the stop.
 Nastoupím do autobusu číslo 24, potom přestoupím na autobus číslo 53. | I will get on bus 24, then change to bus 53.
 Vystoupím a přijdu / vejdu do kina. | I will get off and come / go into the cinema.
+## Possessive svůj: forms
+můj, tvůj, svůj | my, your, own (masculine, nominative)
+moje, tvoje, svoje | my, your, own (feminine and neuter)
+mou, tvou, svou | my, your, own (feminine accusative)
+mého, tvého, svého | genitive and accusative of masculine people
+mému, tvému, svému | dative
+mých, tvých, svých | plural genitive and locative
+moji, tvoji, svoji | plural (masculine people), long form
+mé, tvé, své | short form: plural and feminine
+mojí, tvojí, svojí | feminine genitive, dative and locative
+## Svůj in a sentence
+Bez ___ sešitu nemůžeš udělat DÚ. | Without ___ notebook you cannot do the homework.
+Bez svého sešitu nemůžeš udělat DÚ. | Without your own notebook you cannot do the homework.
+tvůj sešit: Bez tvého sešitu nemůžu udělat DÚ. | your notebook: Without your notebook I cannot do the homework.
+můj sešit: Bez svého sešitu nemůžu udělat DÚ. | my notebook: Without my own notebook I cannot do the homework.
+můj sešit: Bez mého sešitu nemůžeš udělat DÚ. | my notebook: Without my notebook you cannot do the homework.
+## Její: three roles
+To je její syn. | That is her son.
+Bojím se jejího syna. | I am afraid of her son.
+Gratuluju jejímu synovi. | I congratulate her son.
+Znám jejího syna. | I know her son.
+Mluvím o jejím synovi. | I am talking about her son.
+Večeřím s jejím synem. | I am having dinner with her son.
+## Čí? Two roles or three roles
+Eva čeká na svou kamarádku. | Eva is waiting for her own friend.
+To je její kamarádka. = To je kamarádka Evy. | That is her friend. = That is Eva's friend.
+Svůj: 2 osoby, dvě role (Eva = ta, která čeká, i ta, které patří kamarádka). | Svůj: 2 people, two roles (the one who waits is also the owner).
+Jana čeká na její kamarádku. | Jana is waiting for her friend (someone else's).
+To je její kamarádka. = To NENÍ kamarádka Jany. To je kamarádky Magdy. | That is her friend. = That is NOT Jana's friend. It is Magda's friend.
+Její: 3 role (Jana, kamarádka, Magda). | Její: 3 roles (Jana, the friend, Magda).
+Milena potřebuje dárek pro svého bratra. | Milena needs a present for her own brother.
+To je její bratr. = To je bratr Mileny. | That is her brother. = That is Milena's brother.
+Milena kupuje dárek pro jejího bratra. | Milena is buying a present for her (somebody else's) brother.
+To je její bratr. = To NENÍ bratr Mileny. To je bratr Jany. | That is her brother. = That is NOT Milena's brother. That is Jana's brother.
+Svůj = 2 role, její = 3 role. | Svůj = 2 roles, její = 3 roles.
+## Going and leaving
+Jdu na metro. | I am going to the underground.
+Odcházím na metro. | I am leaving for the underground.
+## At the station: a dialogue
+z Ostravy do Prahy a zpátky | from Ostrava to Prague and back
+zpoždění, nástupiště | delay, platform
+pátek ráno | Friday morning
+studentská sleva, studentský průkaz | student discount, student card
+dostat / mít studentskou slevu | get / have a student discount
+trvat | to last, to take (time)
+místenka | seat reservation
+Místenka = místo, můžu sedět. | Místenka = a place, I can sit.
+Jízdenka = jízda, můžu jet. | Jízdenka = a ride, I can travel.
+Kam chce jet cestující? | Where does the passenger want to go?
+Kdy chce jet? | When does he want to go?
+V kolik hodin odjíždí vlak? | At what time does the train leave?
+Ze kterého nástupiště odjíždí vlak? | From which platform does the train leave?
+V kolik hodin dorazí vlak do cílové stanice? | At what time does the train arrive at the destination station?
+Musí si cestující koupit místenku? | Does the passenger have to buy a seat reservation?
+## Homework for 14. 12.: locative plural with adjectives
+Přemýšlím o těch levných a krásných kufrech. | I am thinking about those cheap and beautiful suitcases.
+Nerada cestuji v těch přeplněných a hlučných letadlech. | I do not like travelling in those crowded and noisy planes.
+Mluvili jsme o těch zajímavých a náročných projektech. | We talked about those interesting and demanding projects.
 `;
 const CLASS_NOTES = {};
 { let sections;

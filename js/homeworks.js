@@ -13,6 +13,9 @@ const W4 = 'The accusative: feminine -a becomes -u and -e becomes -i; masculine 
 const W2 = 'The genitive singular: -a or -u for masculine, -y or -e for feminine, -a for neuter. Adjectives take -ého or -é.';
 const WP = 'The past: -l, -la, -lo, -li, matching the subject, plus jsem, jsi, jsme or jste for I, you, we.';
 const HOMEWORK = [
+['2026-12-14', [
+  Write('Write three sentences with the locative plural and two adjectives, as in the class doc: Přemýšlím o těch levných a krásných kufrech. (from the class doc; the email was not checked)', 3, 'Mluvíme o těch zajímavých a náročných projektech.', [['o ','v ','na ']]),
+  Drill('Extra practice: locative plural', 'c:6', 'g:Locative plural')]],
 ['2026-12-11', [
   Link('Verb prefixes and verbs of motion', 'ww:cs/resource/72786764/čeština-pro-cizince/prefixy-slovesa-pohybu'),
   Write('Write the imperfective forms of these verbs, each in a sentence with já: přijít (přicházet) and přijet (přijíždět).', 2, 'Já přicházím domů v šest. Já přijíždím do Prahy vlakem.', [['přicházím'], ['přijíždím']]),

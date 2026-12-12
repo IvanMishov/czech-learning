@@ -362,6 +362,11 @@ vyhnout se = avoid :: Nedotknout se nebo nedělat. S dativem. :: Keep away from;
 vzniknout = come into being / be founded / arise :: Začít existovat. Minulý čas: vznikl. :: Start to exist; past vznikl. :: Česká republika *vznikla* v roce 1993. :: The Czech Republic was founded in 1993.
 utéct = run away / escape :: Rychle odejít, protože se bojím. :: Leave fast. :: Kočka nám *utekla*. :: Our cat ran away.
 odpadkový koš = rubbish bin / trash can / waste bin :: Tam dáváme věci, které už nechceme. :: Where you throw things away. :: Vynes prosím *odpadkový koš*. :: Please take out the rubbish bin.
+# Travel and weather
+místenka = seat reservation :: Místo ve vlaku, které si rezervuju. :: A reserved seat on a train. :: Koupím si *místenku* do Prahy. :: I will buy a seat reservation to Prague.
+studentský průkaz = student card :: Karta, která ukazuje, že jsem student. :: A card showing that I am a student. :: S *studentským průkazem* mám slevu. :: With a student card I get a discount.
+cílová stanice = destination station :: Stanice, kde cesta končí. :: The station where the journey ends. :: Vlak dorazí do *cílové stanice* v pět. :: The train arrives at the destination station at five.
+svůj = one's own / my own / your own :: Patří tomu, kdo dělá větu. :: Belongs to the subject of the sentence. :: Eva čeká na *svou* kamarádku. :: Eva is waiting for her own friend.
 # Verb prefixes
 přenést = carry across / move :: Nést z jednoho místa na druhé. :: Carry from one place to another. :: *Přeneseme* stůl do kuchyně. :: We will carry the table to the kitchen.
 převézt = move by vehicle / transport :: Vézt autem z A do B. :: Take something from A to B by vehicle. :: Musíme *převézt* oblečení. :: We have to transport the clothes.
