@@ -375,6 +375,61 @@ vést / vodit = lead / take / guide :: Jít s někým, kdo neví kudy: vést te�
 letět / létat = fly :: Letět teď, létat často. :: Letět once or now, létat often. :: Zítra *letím* do Řecka. :: Tomorrow I am flying to Greece.
 ztratit se = get lost :: Nevědět, kde jsem. :: Not know where you are. :: V lese jsme se *ztratili*. :: We got lost in the forest.
 vydat se na cestu = set out / set off :: Udělat první krok. :: Take the first step of a journey. :: Ráno jsme se *vydali na cestu*. :: We set out in the morning.
+# Home
+bydlení = housing / living :: Místo, kde bydlíme: byt nebo dům. :: Where one lives: a flat or house. :: *Bydlení* v Praze je drahé. :: Housing in Prague is expensive.
+poschodí = floor / storey :: Jedna úroveň v domě. :: One level of a building. :: Bydlím ve třetím *poschodí*. :: I live on the third floor.
+kuchyň = kitchen :: Pokoj, kde vaříme. :: The room where we cook. :: V *kuchyni* je nová trouba. :: There is a new oven in the kitchen.
+obývací pokoj / obývák = living room :: Pokoj, kde sedíme a díváme se na televizi. :: The room where we sit and watch TV. :: V *obýváku* je gauč a televize. :: In the living room there is a sofa and a TV.
+ložnice = bedroom :: Pokoj, kde spíme. :: The room where we sleep. :: V *ložnici* je velká postel. :: There is a big bed in the bedroom.
+dětský pokoj = children's room :: Pokoj, kde bydlí dítě. :: The room where a child lives. :: V *dětském pokoji* jsou hračky. :: There are toys in the children's room.
+komora = storeroom / pantry :: Malý pokoj na věci, které nepotřebujeme každý den. :: A small room for things we do not need every day. :: Vysavač je v *komoře*. :: The vacuum cleaner is in the storeroom.
+spíž = larder / pantry :: Malá místnost na jídlo. :: A small room for food. :: Brambory jsou ve *spíži*. :: The potatoes are in the larder.
+sklep = cellar :: Místnost pod domem. :: A room under the house. :: Víno je ve *sklepě*. :: The wine is in the cellar.
+půda = attic :: Místo nahoře pod střechou. :: The space up under the roof. :: Staré kufry jsou na *půdě*. :: The old suitcases are in the attic.
+balkon = balcony :: Malé místo venku, které patří k bytu. :: A small outdoor space belonging to a flat. :: Na *balkoně* mám květiny. :: I have flowers on the balcony.
+záchod / toaleta = toilet :: Místnost, kam chodíme na WC. :: The room with the WC. :: *Toaleta* je vedle koupelny. :: The toilet is next to the bathroom.
+pracovna = study :: Pokoj, kde pracujeme doma. :: A room where we work at home. :: Táta pracuje v *pracovně*. :: Dad works in the study.
+hygiena = hygiene :: Mytí a péče o tělo. :: Washing and caring for the body. :: Svou *hygienu* děláme v koupelně. :: We take care of our hygiene in the bathroom.
+předsíň = hall / entrance hall :: První místnost, kam vejdete do bytu. :: The first room you enter in a flat. :: Boty jsou v *předsíni*. :: The shoes are in the hall.
+chodba = corridor / hallway :: Dlouhý úzký prostor mezi pokoji. :: A long narrow space between rooms. :: Na *chodbě* je skříň. :: There is a wardrobe in the corridor.
+nájemné = rent :: Peníze, které platím za byt každý měsíc. :: Money paid for a flat every month. :: *Nájemné* je dvanáct tisíc. :: The rent is twelve thousand.
+knihovna = bookcase / library :: Nábytek na knihy, nebo budova s knihami. :: Furniture for books, or a building with books. :: Knihy mám v *knihovně*. :: I keep my books in the bookcase.
+noční stolek = bedside table :: Malý stůl vedle postele. :: A small table beside the bed. :: Budík stojí na *nočním stolku*. :: The alarm clock is on the bedside table.
+skříň = wardrobe / cupboard :: Velký nábytek na oblečení. :: A big piece of furniture for clothes. :: Svetr je ve *skříni*. :: The jumper is in the wardrobe.
+nádobí = dishes / crockery :: Talíře, hrnky a hrnce. Nemá plurál. :: Plates, mugs and pots. No plural. :: Po večeři myju *nádobí*. :: After dinner I wash the dishes.
+spotřebič = appliance :: Elektrický přístroj v domácnosti. :: An electric device in the home. :: Pračka je domácí *spotřebič*. :: A washing machine is a household appliance.
+vařič = cooker / hob :: Na něm vaříme. :: What we cook on. :: Polévka je na *vařiči*. :: The soup is on the cooker.
+myčka = dishwasher :: Spotřebič, který myje nádobí. :: An appliance that washes dishes. :: Talíře dám do *myčky*. :: I put the plates in the dishwasher.
+trouba = oven :: V ní pečeme maso a koláče. :: What we bake meat and cakes in. :: Kuře je v *troubě*. :: The chicken is in the oven.
+# Weather
+slunečno = sunny :: Svítí slunce. :: The sun is shining. :: Dnes je *slunečno*. :: Today it is sunny.
+oblačno = cloudy :: Na nebi jsou mraky. :: There are clouds in the sky. :: Zítra bude *oblačno*. :: Tomorrow it will be cloudy.
+mokro = wet :: Všechno je od vody. Opak: sucho. :: Covered with water; the opposite of dry. :: Venku je *mokro*. :: It is wet outside.
+# Jobs @ 14. 12.
+šéfkuchař = head chef :: Hlavní kuchař v restauraci. :: The main cook in a restaurant. :: *Šéfkuchař* vaří polévku. :: The head chef is cooking soup.
+řidič = driver :: Řídí auto nebo autobus. :: Someone who drives a car or bus. :: *Řidič* kamionu jede do Německa. :: The lorry driver is going to Germany.
+advokát = lawyer :: Pomáhá lidem s právem. :: Helps people with the law. :: Můj bratr je *advokát*. :: My brother is a lawyer.
+technik = technician :: Opravuje přístroje. :: Someone who repairs devices. :: *Technik* opravuje pračku. :: The technician is repairing the washing machine.
+taxikář = taxi driver :: Jezdí taxíkem. :: Someone who drives a taxi. :: *Taxikář* čeká před hotelem. :: The taxi driver is waiting in front of the hotel.
+hasič = firefighter :: Hasí požár. :: Someone who puts out fires. :: *Hasiči* přijeli za pět minut. :: The firefighters arrived in five minutes.
+politik = politician :: Pracuje v politice. :: Someone who works in politics. :: Ten *politik* mluví v televizi. :: That politician is speaking on TV.
+komentátor = commentator :: Říká svůj názor v televizi nebo v novinách. :: Someone who gives opinions on TV or in newspapers. :: *Komentátor* mluví o fotbale. :: The commentator is talking about football.
+prodavač = shop assistant :: Prodává zboží v obchodě. :: Someone who sells goods in a shop. :: *Prodavač* mi poradil. :: The shop assistant advised me.
+ředitel = director / headteacher :: Šéf firmy nebo školy. :: The head of a company or school. :: *Ředitel* je na schůzce. :: The director is in a meeting.
+manažer = manager :: Řídí lidi a práci ve firmě. :: Someone who manages people and work. :: Naši *manažeři* jsou v Praze. :: Our managers are in Prague.
+programátor = programmer :: Píše programy pro počítač. :: Someone who writes computer programs. :: *Programátor* pracuje doma. :: The programmer works from home.
+ekolog = ecologist :: Chrání přírodu. :: Someone who protects nature. :: *Ekologové* chtějí čistou řeku. :: The ecologists want a clean river.
+spisovatel = writer :: Píše knihy. :: Someone who writes books. :: *Spisovatelé* píšou knihy. :: Writers write books.
+premiér = prime minister :: Hlavní člověk vlády. :: The head of a government. :: *Premiér* mluví s novináři. :: The prime minister is speaking to journalists.
+ministr = minister :: Člen vlády. :: A member of the government. :: *Ministr* přijel do Prahy. :: The minister came to Prague.
+prezident = president :: Hlava státu. :: The head of a state. :: *Prezident* mluví v televizi. :: The president is speaking on TV.
+fotograf = photographer :: Fotografuje lidi a věci. :: Someone who takes photos. :: *Fotograf* je na svatbě. :: The photographer is at the wedding.
+kameraman = camera operator :: Natáčí film nebo televizi. :: Someone who films for cinema or TV. :: *Kameramani* natáčejí film. :: The camera operators are shooting a film.
+chirurg = surgeon :: Lékař, který operuje. :: A doctor who operates. :: *Chirurg* je ve špitále. :: The surgeon is in the hospital.
+automechanik = car mechanic :: Opravuje auta. :: Someone who repairs cars. :: *Automechanici* opravují moje auto. :: The car mechanics are repairing my car.
+revizor = ticket inspector :: Kontroluje jízdenky v MHD. :: Someone who checks tickets on public transport. :: *Revizor* chce vidět jízdenku. :: The inspector wants to see my ticket.
+# Travel and weather
+MHD = public transport :: Městská hromadná doprava: autobus, tramvaj, metro. :: City public transport: bus, tram, underground. :: Do práce jezdím *MHD*. :: I go to work by public transport.
 `.split('\n')) {
   if (l.startsWith('# ')) { const [name, dates] = l.slice(2).split(' @ '); topic = name; if (!WORD_TOPICS.some(t => t.name === name)) WORD_TOPICS.push({ name, dates }); continue; }
   if (!l.includes(' :: ')) continue;

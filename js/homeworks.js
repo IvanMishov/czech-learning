@@ -13,6 +13,15 @@ const W4 = 'The accusative: feminine -a becomes -u and -e becomes -i; masculine 
 const W2 = 'The genitive singular: -a or -u for masculine, -y or -e for feminine, -a for neuter. Adjectives take -ého or -é.';
 const WP = 'The past: -l, -la, -lo, -li, matching the subject, plus jsem, jsi, jsme or jste for I, you, we.';
 const HOMEWORK = [
+['2026-12-15', [
+  Link('Housing: vocabulary', 'la:pu9bxk3sc20'),
+  Link('House: vocabulary', 'ww:cs/resource/29790195/dům-house'),
+  Link('Where is what and what do we do where? (1)', 'la:pmih26urj20'),
+  Link('Where is what and what do we do where? (2)', 'la:pko8f6ncn20'),
+  Link('Where is what and what do we do where? (3)', 'la:pz5ucf3gj20'),
+  Link('Nominative plural of masculine people: To jsou…', 'ww:cs/resource/58265245/čeština-pro-cizince/nominativ-plurálu-ma-to-jsou'),
+  Write('Nominative plural of masculine people (the attachment was not opened): write three sentences with To jsou… and an adjective, as in the class: staří politici, slavní zpěváci.', 3, 'To jsou slavní zpěváci. To jsou staří politici. To jsou chytří učitelé.', [['jsou']]),
+  Drill('Extra practice: plural of people', 'g:Plural people', 'g:Plural adjectives')]],
 ['2026-12-14', [
   Write('Write three sentences with the locative plural and two adjectives, as in the class doc: Přemýšlím o těch levných a krásných kufrech. (from the class doc; the email was not checked)', 3, 'Mluvíme o těch zajímavých a náročných projektech.', [['o ','v ','na ']]),
   Drill('Extra practice: locative plural', 'c:6', 'g:Locative plural')]],

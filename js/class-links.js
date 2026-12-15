@@ -409,5 +409,15 @@ const CLASS_LINKS = {
    "kvíz slovesa pohybu prefixy se",
    "https://wordwall.net/cs/resource/11540605/%C4%8De%C5%A1tina-pro-cizince/kv%C3%ADz-slovesa-pohybu-prefixy-se"
   ]
+ ],
+ "2026-12-14": [
+  [
+   "nominativ plurálu Ma",
+   "https://wordwall.net/resource/120755893/nominativ-plur%C3%A1lu-ma"
+  ],
+  [
+   "19 můj byt A1–A2 (podcast)",
+   "https://ceskepodcasty.cz/podcast/ucime-se-cesky-1/19-muj-byt-a1-a2"
+  ]
  ]
 };

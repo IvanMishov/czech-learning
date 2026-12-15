@@ -2920,6 +2920,119 @@ Musí si cestující koupit místenku? | Does the passenger have to buy a seat r
 Přemýšlím o těch levných a krásných kufrech. | I am thinking about those cheap and beautiful suitcases.
 Nerada cestuji v těch přeplněných a hlučných letadlech. | I do not like travelling in those crowded and noisy planes.
 Mluvili jsme o těch zajímavých a náročných projektech. | We talked about those interesting and demanding projects.
+# 2026-12-14
+## Numbers: 85 and its adjectives
+85 = osmdesátý pátý | 85th: eighty-fifth (ordinal)
+Dědeček oslavil osmdesáté páté narozeniny. | Grandfather celebrated his eighty-fifth birthday.
+Je mu osmdesát pět let. | He is eighty-five years old.
+Je mu pětaosmdesát. = německá verze (trochu „retro“, médium) | He is eighty-five. = the German way (a bit "retro", a medium style)
+Pětaosmdesátiletý dědeček jel na kole až do Německa. | An eighty-five-year-old grandfather cycled all the way to Germany.
+Osmdesáti pětiletý dědeček jel na kole až do Německa. | An eighty-five-year-old grandfather cycled all the way to Germany (the other way to write it).
+Pětaosmdesátiletá babička jela na kole až do Německa. | An eighty-five-year-old grandmother cycled all the way to Germany.
+Dědeček (85 let) jel na kole… | Grandfather (85 years old) cycled…
+Dědeček, kterému je 85 let, jel na kole… | Grandfather, who is 85 years old, cycled…
+## Weather: past, present and future
+bylo / byla, je, bude | it was, it is, it will be
+foukal, fouká, bude foukat | it blew, it blows, it will blow
+sněžilo, sněží, bude sněžit | it snowed, it snows, it will snow
+pršelo, prší, bude pršet | it rained, it rains, it will rain
+## Weather: pictures
+Je jasno. Svítí slunce. Je slunečno. | It is clear. The sun is shining. It is sunny.
+Je zataženo. | It is overcast.
+Je polojasno. | It is partly cloudy.
+Je oblačno. | It is cloudy.
+## Weather: now
+Je jasno. | It is clear.
+Je teplo. Svítí slunce. | It is warm. The sun is shining.
+Je slunečno. | It is sunny.
+Neprší. | It is not raining.
+## Weather: future
+Bude svítit slunce. | The sun will shine.
+Bude slunečno. | It will be sunny.
+Nebude chladno. | It will not be cold.
+Nebude mrznout. | It will not freeze.
+Bude jasno. | It will be clear.
+Bude teplo. | It will be warm.
+Nebude zataženo. | It will not be overcast.
+Nebude pršet. | It will not rain.
+## Weather: past
+Pršelo. | It rained.
+Bylo chladno. | It was cold.
+Bylo zataženo. | It was overcast.
+Bylo mokro. | It was wet.
+Byla zima a bylo chladno. | It was winter and it was cold.
+Mrzlo. | It froze.
+Sněžilo. | It snowed.
+Byla bouřka. | There was a storm.
+Pršelo a bylo chladno. | It rained and it was cold.
+## Phrases for giving an opinion and nominative plural of masculine people
+fráze (jak říct svůj názor) | phrases (how to say your opinion)
+nominativ plurálu Ma | the nominative plural of masculine animate nouns
+doktoři, číšníci, kuchaři, šéfkuchaři, hosté, zpěváci, herci, politici, komentátoři | doctors, waiters, cooks, head chefs, guests, singers, actors, politicians, commentators
+moderátoři, prezidenti, ministři, premiéři | presenters, presidents, ministers, prime ministers
+profesoři, učitelé, ředitelé | professors, teachers, directors
+prodavači, zákazníci, konzultanti, hasiči | shop assistants, customers, consultants, firefighters
+fotografové, kameramani, automechanici, turisté (turisti) | photographers, camera operators, car mechanics, tourists
+chirurgové, lékaři, moderátoři, řidiči (kamionu) | surgeons, doctors, presenters, (lorry) drivers
+ekonomové, advokáti, technici, ekologové, taxikáři | economists, lawyers, technicians, ecologists, taxi drivers
+programátoři, ekologové, manažeři | programmers, ecologists, managers
+Spisovatelé píšou knihy. | Writers write books.
+novináři | journalists
+městská hromadná doprava (MHD) = autobus, tramvaj | public transport (MHD) = bus, tram
+Revizoři nastupují do MHD a kontrolují jízdenky. | Ticket inspectors get on public transport and check tickets.
+Když nemám jízdenku, dostanu pokutu. | When I have no ticket, I get a fine.
+## Nominative plural with adjectives
+hezký syn > hezcí synové | a handsome son > handsome sons
+starý politik > staří politici | an old politician > old politicians
+malý vnuk > malí vnuci | a small grandson > small grandsons
+velký manažer > velcí manažeři | a big manager > big managers
+slavný zpěvák > slavní zpěváci | a famous singer > famous singers
+dobrý dědeček > dobří dědečci | a good grandfather > good grandfathers
+nudný strýc > nudní strýcové | a boring uncle > boring uncles
+hodný tatínek > hodní tatínkové | a kind dad > kind dads
+krásný bratranec > krásní bratranci | a handsome cousin > handsome cousins
+chytrý učitel > chytří učitelé | a clever teacher > clever teachers
+rychlý pes > rychlí psi | a fast dog > fast dogs
+starý muž > staří muži | an old man > old men
+mladý student > dva mladí studenti | a young student > two young students
+mladí kamarádi | young friends
+inteligentní pán > inteligentní pánové | an intelligent gentleman > intelligent gentlemen
+## Spelling changes before the plural ending -i
+n > ň, t > ť, r > ř: doktoři | n > ň, t > ť, r > ř (for example doktor > doktoři)
+k > c, d > ď | k becomes c, d becomes ď
+asijský > asijští (čeští režiséři) | Asian (Czech directors)
+sympatický > sympatičtí (angličtí herci) | likeable (English actors)
+h > z: Praha > v Praze | h becomes z: Prague > in Prague
+pstruh > pstruzi | trout > trout (plural)
+drahý > drazí | dear, expensive > dear, expensive (plural)
+vysoký kluk, krátký, velký > vysocí kluci | a tall boy, short, big > tall boys
+## Possessives in the plural
+moji, tvoji, naši, vaši | my, your, our, your (plural people)
+jeho, její, jejich | his, her, their (they do not change)
+## Housing: a text from the podcast
+bydlení, byt, dům | housing, flat, house
+Kolik poschodí má dům, ve kterém bydlí paní Jana? 6 poschodí | How many floors does the house have where Mrs Jana lives? 6 floors
+Jaký je byt paní Jany? 2+1 (dva pokoje + kuchyň), je malý | What is Mrs Jana's flat like? 2+1 (two rooms + a kitchen), it is small
+Jaké jsou názvy pokojů? | What are the names of the rooms?
+kuchyň, obývák = obývací pokoj, ložnice (F), komora, spíž (jídlo), dětský pokoj | kitchen, living room, bedroom (feminine), storeroom, larder (food), children's room
+koupelna (2v1 nebo zvlášť) + záchod / toaleta, pracovna | bathroom (2 in 1 or separate) + toilet, study
+Kde se staráme o svou hygienu? Koupelna. | Where do we take care of our hygiene? The bathroom.
+Jak se jmenuje místo, kde jsou věci, které nepotřebujeme každý den? komora, sklep (dole), půda | What is the place called where there are things we do not need every day? storeroom, cellar (down), attic
+Kde je půda? Nahoře pod střechou. | Where is the attic? Up under the roof.
+Mají malý balkon? Ano. | Do they have a small balcony? Yes.
+Vyjmenujte nábytek: židle, knihovna, gauč = pohovka, postel, stůl, noční stolek, skříň, komoda, (skříňka), křeslo | Name the furniture: chair, bookcase, sofa, bed, table, bedside table, wardrobe, chest of drawers, (small cupboard), armchair
+Vyjmenujte nádobí: hrnek, hrneček (hrnečky), talíř, sklenice, příbory | Name the dishes: mug, small mug (mugs), plate, glass, cutlery
+Vyjmenujte nějaký spotřebič (elektronika): vařič, televize, počítač, pračka, myčka, lednička (lednice), trouba | Name an appliance (electronics): cooker, television, computer, washing machine, dishwasher, fridge, oven
+Jak se jmenuje první pokoj, kam přijdete, když vejdete do bytu / domu? předsíň (F), chodba (F) | What is the first room called that you come to when you enter a flat / house? hall (feminine), corridor (feminine)
+Co platím, když si pronajmu byt? nájemné (N) = peníze, nájem (Mi) | What do I pay when I rent a flat? rent (neuter) = money, tenancy (masculine inanimate)
+## A train and svůj
+přední / zadní část | the front / back part
+směr příjezdu (odkud jede) | the direction of arrival (where it comes from)
+směr odjezdu (kam jede) | the direction of departure (where it goes to)
+řadit vůz | to put a carriage in order
+vůz, vozy | carriage, carriages
+Zítra se půjdeme podívat na svůj nový byt. = náš byt | Tomorrow we will go and look at our own new flat. = our flat
+Zítra se půjdeme podívat na jeho nový byt. = jeho byt od Filipa | Tomorrow we will go and look at his new flat. = his flat, Filip's
 `;
 const CLASS_NOTES = {};
 { let sections;
