@@ -419,5 +419,39 @@ const CLASS_LINKS = {
    "19 můj byt A1–A2 (podcast)",
    "https://ceskepodcasty.cz/podcast/ucime-se-cesky-1/19-muj-byt-a1-a2"
   ]
+ ],
+ "2026-12-15": [
+  [
+   "koncovky dativu plurálu",
+   "https://wordwall.net/resource/38618970/%C4%8De%C5%A1tina-pro-cizince/koncovky-dativu-plur%C3%A1lu"
+  ],
+  [
+   "bydlení slovíčka",
+   "https://wordwall.net/resource/20613352/bydlen%C3%AD-slov%C3%AD%C4%8Dka"
+  ],
+  [
+   "l7 dům",
+   "https://wordwall.net/cs/resource/15085102/l7-d%C5%AFm"
+  ]
+ ],
+ "2026-12-16": [
+  [
+   "pokoje",
+   "https://wordwall.net/cs/resource/79648843/pokoje"
+  ]
+ ],
+ "2026-12-17": [
+  [
+   "nominativ plurálu Ma",
+   "https://wordwall.net/resource/81292990/%C4%8De%C5%A1tina-pro-cizince/nominativ-plur%C3%A1lu-ma"
+  ],
+  [
+   "filmové žánry",
+   "https://wordwall.net/cs/resource/68302773/%C4%8Dj/filmov%C3%A9-%C5%BE%C3%A1nry"
+  ],
+  [
+   "dativ plurálu: vyberte správnou formu",
+   "https://wordwall.net/cs/resource/81300962/dativ-plur%C3%A1lu-vyberte-spr%C3%A1vnou-formu-a-potom-utvo%C5%99te-podobnou"
+  ]
  ]
 };

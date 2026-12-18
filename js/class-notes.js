@@ -3033,6 +3033,254 @@ směr odjezdu (kam jede) | the direction of departure (where it goes to)
 vůz, vozy | carriage, carriages
 Zítra se půjdeme podívat na svůj nový byt. = náš byt | Tomorrow we will go and look at our own new flat. = our flat
 Zítra se půjdeme podívat na jeho nový byt. = jeho byt od Filipa | Tomorrow we will go and look at his new flat. = his flat, Filip's
+# 2026-12-15
+## Playgrounds
+Fotbalové hřiště, hřiště pro děti (dětské hřiště), workoutové hřiště | A football pitch, a playground for children (a children's playground), a workout playground
+## Housing: vocabulary
+kk = kuchyňský kout | kk = a kitchenette (a kitchen corner)
+sklep: uhlí, nářadí, (technická místnost) | cellar: coal, tools, (a utility room)
+sprchový kout, gel, mýdlo + mycí houba | shower cubicle, gel, soap + a washing sponge
+po sprchování / po sprše používáme ručník, umyvadlo, zrcadlo, vana | after showering we use a towel, a washbasin, a mirror, a bath
+plot, houpačka na zahradě | a fence, a swing in the garden
+## The layout of a flat (picture)
+2+kk / 2kk: 1 obývák + kuchyň (2v1), kk, 2, wc | 2+kk / 2kk: 1 living room + kitchen (two in one), kitchenette, 2 (second room), toilet
+2 + 1: 1, 2, kuchyň, wc | 2+1: room 1, room 2, a separate kitchen, toilet
+## Renting
+pronajímat / pronajmout někomu | to rent out to somebody (imperfective / perfective)
+pronajmout si / pronajímat si | to rent for oneself
+nemám dům / byt a potřebuju bydlet | I do not have a house / flat and I need to live somewhere (this is pronajmout si)
+Mám dům / byt, ale nepotřebuju ho, protože bydlím jinde. | I have a house / flat, but I do not need it, because I live elsewhere (this is pronajmout někomu)
+osobní vlastnictví = je na 100 % náš | personal ownership = it is 100 % ours
+koupit si byt / dům | to buy a flat / a house
+## Dialogues at an estate agent's
+realitní kancelář (F) | estate agency (feminine)
+realitní makléř/ka | estate agent (man / woman)
+byt / dům je zařízený = je v něm nábytek (+ lednička, pračka) | a flat / house is furnished = there is furniture in it (+ a fridge, a washing machine)
+byt / dům je nezařízený = není v něm nábytek, není tam lednička, pračka | a flat / house is unfurnished = there is no furniture in it, no fridge, no washing machine
+Můžu mít v bytě zvíře? Kocoura? Psa? | Can I keep an animal in the flat? A tomcat? A dog?
+(Můžu mít v bytě dítě?) | (Can I have a child in the flat?)
+Je v domě klid? Pronajímatel to nemusí vědět, protože tam nebydlí. | Is the house quiet? The landlord does not have to know, because he does not live there.
+## The dative plural: Komu? Čemu?
+OTÁZKA: Komu? Čemu? – DATIV (D) | QUESTION: To whom? To what? – DATIVE (D)
+Komu telefonuješ? Telefonuju spolužákům. Komu? = D | Who are you phoning? I am phoning my classmates. Komu? = D
+Čemu nerozumíš? Nerozumím těm větám. Čemu? = D | What do you not understand? I do not understand those sentences. Čemu? = D
+ukazovací zájmeno: těm | demonstrative pronoun: těm
+M: studentům, sešitům, mužům, pokojům: ům | masculine: students, notebooks, men, rooms: ending -ům
+lidem !!!! | lidem (people) is irregular: -em
+horrorům | horror films (dative plural)
+F: ženám (a > ám), židlím (e > ím), skříním (měkká souhláska + ím), místnostem (tvrdá souhláska + em) | feminine: women (a > ám), chairs (e > ím), wardrobes (soft consonant + ím), rooms (hard consonant + em)
+kamarádkám | to the girl friends
+Neu: městům (o > ům), mořím (e > ím), náměstím (í + m) | neuter: cities (o > ům), seas (e > ím), squares (í + m)
+M + F | masculine + feminine
+## The dative plural with directions
+Jdu směrem k/ke obchodům, parkům | I am going in the direction of the shops, the parks
+Naproti obývákům jsou dvě koupelny. | Opposite the living rooms there are two bathrooms.
+To kino stojí naproti autům, nádražím, divadlům, hřištím, parkovištím. | That cinema stands opposite the cars, the stations, the theatres, the playgrounds, the car parks.
+auto > autům, nádraží > nádražím, divadlo > divadlům, hřiště > hřištím, parkoviště > parkovištím | car > cars, station > stations, theatre > theatres, playground > playgrounds, car park > car parks
+Jdu směrem k divadlům, hřištím, parkovištím. | I am going in the direction of the theatres, the playgrounds, the car parks.
+## věc, ovoce and ovce
+věc (F) jako tvrdá konsonanta jako místnost | věc (feminine) is like a hard consonant, like místnost
+věci jako místnosti | věci like místnosti
+věcí jako místností | věcí like místností
+ovoce (N) = banán, pomeranč | fruit (neuter) = banana, orange
+ovce (F) = zvíře | a sheep (feminine) = an animal
+## Sentences with the dative plural
+Kvůli problémům mého bratra nemůžeme jet na dovolenou. | Because of my brother's problems we cannot go on holiday.
+Děkuju učitelům za pomoc. | I thank the teachers for their help.
+Telefonuju svým kolegům každý den. | I phone my colleagues every day.
+Příští měsíc pojedeme na dovolenou k (ke dvěma) mořím. | Next month we will go on holiday to (two) seas.
+Omlouvám se studentkám za to, že jsem přišla pozdě. | I apologise to the students for coming late.
+Hlasitá hudba vadí mým psům. | Loud music bothers my dogs.
+Mým psům vadí hlasitá hudba. | My dogs are bothered by loud music.
+Díky hypotékám můžeme koupit byt / y. | Thanks to mortgages we can buy a flat / flats.
+Děkuju sousedům za pozornost. | I thank the neighbours for their attention.
+Rozumím počítačům. | I understand computers.
+Jdu směrem k těm moderním budovám. | I am going in the direction of those modern buildings.
+Naproti kancelářím je nová kavárna. | Opposite the offices there is a new café.
+Jdu směrem k dívkám. | I am going in the direction of the girls.
+Blahopřeju dívkám k úspěchu. | I congratulate the girls on their success.
+Díky ovcím nemám hlad, protože jsem snědla. | Thanks to the sheep I am not hungry, because I have eaten.
+Díky ovcím mi není zima, protože mám vlněný svetr. | Thanks to the sheep I am not cold, because I have a woollen jumper.
+Moje nová mikina se hodí ke kalhotám. | My new sweatshirt goes well with the trousers.
+Děkujeme postelím za kvalitní spánek. | We thank the beds for a good sleep.
+Kupuju dárky svým kolegyním. | I buy presents for my female colleagues.
+(dědeček říká:) Zítra půjdu k dětem. | (the grandfather says:) Tomorrow I will go to the children.
+Pomáháme lidem na ulici. | We help people in the street.
+Naproti garážím je škola. | Opposite the garages there is a school.
+# 2026-12-16
+## Rooms, flat, JESTLI, locative plural
+Žena čeká dítě. (Manželé čekají dítě.) | A woman is expecting a child. (A married couple is expecting a child.)
+dítě, miminko | child, baby
+Žena je těhotná. | The woman is pregnant.
+## Talking about: the locative
+mluvit o kom, čem | to talk about somebody, something
+přemýšlet o kom, čem | to think about somebody, something
+Na kom/čem to záleží/závisí? | Who / what does it depend on?
+O kom/čem čteš knihu / článek? | Who / what are you reading a book / article about?
+## Locative plural of adjectives: -ých, -ích
+adjektivum: -ých, -ích | adjectives: -ých, -ích
+nominativ pl. > nominativ sg. > lokál pl. | nominative plural > nominative singular > locative plural
+české knihy > česká kniha > Přemýšlíme o českých knihách. | Czech books > a Czech book > We are thinking about Czech books.
+malých dětech | small children
+divadelních hrách | theatre plays
+historických památkách | historic monuments
+amerických filmech | American films
+hezkých ženách | beautiful women
+pražských galeriích | Prague galleries
+zajímavých mužích | interesting men
+francouzských malířích | French painters
+Díváme se na dokument o starých hradech a krásných zámcích. | We are watching a documentary about old castles and beautiful chateaux.
+o zahraničních zájezdech | about trips abroad
+o starých zvycích | about old customs
+o milých tlumočnicích | about nice interpreters
+dobrých hotelech | good hotels
+špinavých apartmánech | dirty apartments
+jeden italský skladatel > o italských skladatelích | one Italian composer > about Italian composers
+nezapomenutelná dovolená > o nezapomenutelných dovolených | an unforgettable holiday > about unforgettable holidays
+neřešitelný problém > o neřešitelných problémech | an unsolvable problem > about unsolvable problems
+O čem / o kom chcete mluvit? České knihy, malé děti, divadelní hry, historické památky, americké filmy, hezké ženy, pražské galerie, zajímaví muži, francouzští malíři, staré hrady a krásné zámky, zahraniční zájezdy, staré zvyky, milé tlumočnice, dobré hotely, špinavé apartmány, italští skladatelé, nezapomenutelné dovolené, neřešitelné problémy. | What do you want to talk about? Czech books, small children, theatre plays, historic monuments, American films, beautiful women, Prague galleries, interesting men, French painters, old castles and beautiful chateaux, trips abroad, old customs, nice interpreters, good hotels, dirty apartments, Italian composers, unforgettable holidays, unsolvable problems. (textbook exercise 3)
+historická náměstí, stará města, luxusní auta, moderní kina, dětská hřiště, mezinárodní letiště, zelené parky, veselí Češi | historic squares, old towns, luxury cars, modern cinemas, children's playgrounds, international airports, green parks, cheerful Czechs
+párky | sausages
+jeden pár (v rohlíku) | a sausage (in a roll)
+historické náměstí > o historických náměstích | a historic square > about historic squares
+staré město > o starých městech | an old town > about old towns
+luxusní auto > o luxusních autech | a luxury car > about luxury cars
+moderní kino > o moderních kinech | a modern cinema > about modern cinemas
+mezinárodní letiště > o mezinárodních letištích | an international airport > about international airports
+dětské hřiště > o dětských hřištích | a children's playground > about children's playgrounds
+jeden zelený park, k > c: Procházím se po zelených parcích. | one green park, k > c: I am walking in green parks.
+jeden veselý Čech, ch > š: o veselých Češích | one cheerful Czech, ch > š: about cheerful Czechs
+## Spelling changes
+nominativ pl. > nominativ sg. > lokál pl. – k > c, r > ř, h > z | k > c, r > ř, h > z
+ský > ští, cký > čtí, ký > cí | -ský > -ští, -cký > -čtí, -ký > -cí
+vysoký > vysocí, velký > velcí | tall, big (plural of people)
+## Rooms: a picture
+ložnice | bedroom
+velká postel = „letiště“ = manželská postel | a big bed = "an airport" = a double (marital) bed
+naproti posteli je komoda s malou televizí | opposite the bed there is a chest of drawers with a small television
+Co je součástí obýváku? | What is part of the living room?
+sporák (vařič) | cooker (hob)
+koupelna spojená se záchodem | a bathroom joined to the toilet
+kobereček | a small carpet (a rug)
+obouvám se, oblékám se X zouvám se, svlékám se | I put on my shoes, I get dressed X I take off my shoes, I get undressed
+chodba | corridor
+rohožka | doormat
+## Compliments and a textbook task
+b) hezké oblečení: Sluší ti to! Jsi hezký. | b) nice clothes: It suits you! You look handsome.
+a) = dělá věci dobře | a) = he does things well
+e) Proč je Norbert šikovný? | e) Why is Norbert clever with his hands?
+mám hodně úkolů, práce a mám všechno hotovo do konce pracovní doby (15:00) | I have a lot of tasks and work, and I have everything done by the end of working hours (3 p.m.)
+## JESTLI: a textbook exercise
+1. Pracujte podle vzoru. | 1. Work according to the model.
+Vzor: Nevím, jestli půjdu zítra do školy. | Model: I do not know whether I will go to school tomorrow.
+ano / ne: půjdu / nepůjdu | yes / no: I will go / I will not go
+a) Chci vědět, jestli to můžu udělat. Chci vědět, jestli máš zítra čas. Chci vědět, jestli zítra pojedu do Prahy s manželem. Chci vědět, jestli to mám správně. | a) I want to know whether I can do it. I want to know whether you have time tomorrow. I want to know whether I will go to Prague with my husband tomorrow. I want to know whether I have it right.
+b) Zeptáme se, jestli (když, pokud) tomu domácímu úkolu nebudeme rozumět. | b) We will ask whether (if) we do not understand the homework.
+c) Neví, jestli pojedou na dovolenou na hory, nebo k moři. Neví, jestli večer půjdou do restaurace. | c) He does not know whether they will go on holiday to the mountains or to the sea. He does not know whether they will go to a restaurant in the evening.
+d) Čekali jsme, jestli pojede tramvaj. Čekali jsme, jestli bude ten hrneček sleva (30 %). | d) We were waiting to see whether the tram would run. We were waiting to see whether that mug would be on sale (30 % off).
+e) Musí se podívat, jestli bude obchod otevřený. Musí se podívat, jestli je v lednici dort. Musí se podívat, jestli bude zítra pršet. | e) He has to look whether the shop will be open. He has to look whether there is a cake in the fridge. He has to look whether it will rain tomorrow.
+f) Už víte, jestli pojedete v létě k moři? Už víte, jestli zůstanete v Praze? Už víte, jestli budete mít v úterý volno? | f) Do you know yet whether you will go to the sea in summer? Do you know yet whether you will stay in Prague? Do you know yet whether you will be free on Tuesday?
+čekat na tramvaj / na kamaráda / na přítelkyni | to wait for the tram / for a friend / for a girlfriend
+čekat, očekávat = myslet si, že se něco stane (Čekali jsme, jestli Petr zavolá.) | to wait, to expect = to think that something will happen (We were waiting to see whether Petr would call.)
+## Adverts: what are we looking for?
+Co hledáme? byt, minimálně 3+1, balkon a výtah, možnost parkování | What are we looking for? a flat, at least 3+1, a balcony and a lift, the possibility of parking
+Co hledáme? pronájem bytu, minimálně 4+1, nepotřebujeme nábytek, máme vlastní nábytek, blízko školy a obchodů, možnost okamžitého nastěhování | What are we looking for? a flat to rent, at least 4+1, we do not need furniture, we have our own furniture, close to a school and shops, the possibility of moving in at once
+Co hledáme? dům, minimálně 4+1, zahradu a garáž, možnost mít psa | What are we looking for? a house, at least 4+1, a garden and a garage, the possibility of keeping a dog
+Co hledám? pronájem bytu, byt 2+1, alespoň částečně zařízený, blízko metra a obchodů, blízko parku | What am I looking for? a flat to rent, a 2+1 flat, at least partly furnished, close to the underground and shops, close to a park
+## A dialogue at the estate agency: put in order
+A. „Mám tu pro vás dva byty. Jeden je 2+kk v centru a druhý 3+1 kousek od parku. Který z bytů vás zajímá?“ | A. "I have two flats for you here. One is a 2+kk in the centre and the other a 3+1 not far from the park. Which of the flats interests you?"
+B. „Ano, podíváme se na ně. Domluvíme si termín prohlídek.“ | B. "Yes, we will have a look at them. We will arrange a date for viewings."
+C. „Dobrý den, vítám vás v naší realitní kanceláři. Jak vám mohu pomoci?“ | C. "Good day, welcome to our estate agency. How can I help you?"
+D. A můžete mi poslat také fotografie? | D. And can you send me photographs too?
+E. „Dobrý den, sháním byt 2+1 nebo 3+1 v klidné lokalitě, nejlépe v blízkosti MHD.“ | E. "Good day, I am looking for a 2+1 or 3+1 flat in a quiet area, ideally close to public transport."
+F. „Zatím ten u parku, ale chci vidět oba osobně, je to možné?“ | F. "For now the one by the park, but I want to see both in person, is that possible?"
+G. „Jaký máte přibližný rozpočet?“ | G. "What is your approximate budget?"
+H. „Děkuji, na shledanou.“ | H. "Thank you, goodbye."
+I. „Ideálně kolem 18 tisíc měsíčně.“ | I. "Ideally about 18 thousand a month."
+J. „Ano, to nebude problém. Mohu vám je poslat e-mailem.“ | J. "Yes, that will not be a problem. I can send them to you by e-mail."
+Správné pořadí: 1C 2E 3A 4F 5G 6I 7B 8D 9J 10H | The correct order: 1C 2E 3A 4F 5G 6I 7B 8D 9J 10H
+rozpočet = budget | rozpočet = budget
+velikost bytu: 1kk, 1+1, 2kk, 2+1, 3+1 | the size of a flat: 1kk, 1+1, 2kk, 2+1, 3+1
+Ve kterém patře? výtah, dostatek světla (minus 1) | Which floor? a lift, enough light (the minus-one floor)
+zahrada, parkoviště, balkon, terasa | garden, car park, balcony, terrace
+výhled? Co je blízko? Co je daleko? zastávka | a view? What is near? What is far? a stop
+cena (nájemné) s poplatky (elektřina, plyn, internet) nebo bez poplatků? | the price (rent) with fees (electricity, gas, internet) or without fees?
+kauce (F) = peníze pro jistotu | a deposit (feminine) = money for security
+v centru města? na okraji města | in the city centre? on the edge of the city
+# 2026-12-17
+## Christmas words
+vánoční čelenka | Christmas headband
+sněhová vločka | snowflake
+vánoční stromeček | Christmas tree
+hvězda (kometa) | star (comet)
+parohy | antlers
+rolnička / y | a small bell / bells
+## Marriage
+být ženatý = mít manželku = být manžel | to be married (of a man) = to have a wife = to be a husband
+## Nominative plural of masculine people
+k > c | k > c
+r > ř | r > ř
+h > z | h > z
+ský > ští, cký > čtí | -ský > -ští, -cký > -čtí
+ký > cí: vysoký > vysocí, velký > velcí | -ký > -cí: tall > tall (plural), big > big (plural)
+## Spelling changes in three cases
+lokál sg. F (dativ sg. F): k > c: banka > v bance; ch > š: sprcha > ve sprše; h > z: Praha > v Praze; r > ř: sestra > o sestře; (g > z: Olga > Olze) | locative singular feminine (dative singular feminine): bank > in the bank; shower > in the shower; Prague > in Prague; sister > about the sister; (Olga > Olga)
+nominativ pl. Ma: k > c: kluk > kluci, velký > velcí; ch > š: Čech > Češi, tichý > tiší; h > z: pstruh > pstruzi, drahý > drazí; r > ř: doktor > doktoři, starý > staří; !!!! cký, ský !!! | nominative plural, masculine animate: boy > boys, big > big; Czech > Czechs, quiet > quiet; trout > trout, dear > dear; doctor > doctors, old > old; watch out for -cký, -ský!
+lokál pl. M: k > c: kluk > o klucích, park > po parcích; ch > š: Čech > o Češích; h > z: pstruh > pstruzích | locative plural masculine: boy > about boys, park > in parks; Czech > about Czechs; trout > trout
+## Case forms of snídaně and židle
+1. snídaně, židle; 2. snídaně, židle; 3. snídani, židli; 4. snídani, židli; 6. snídani, židli; 7. snídaní, židlí | 1. breakfast, chair; 2. breakfast, chair; 3. to breakfast, to a chair; 4. breakfast, chair; 6. about breakfast, about a chair; 7. with breakfast, with a chair
+## Nominative plural: Ma
+nominativ plurálu Ma | nominative plural, masculine animate
+## Film genres and the theatre
+filmové žánry | film genres
+animovaný film | an animated film
+dokumentární film | a documentary
+filmy natočené podle knižní předlohy | films made from a book
+být v opeře = v divadle | to be in the opera = in the theatre
+být na opeře = na tom představení | to be at the opera = at that performance
+divadelní představení = opera, činohra (herci hrají), muzikál, komedie, tragédie, drama, balet | a theatre performance = opera, a play (actors act), a musical, comedy, tragedy, drama, ballet
+vstupné = peníze za lístek / vstupenku (na film) | the entrance fee = money for a ticket (to a film)
+legrace = situace, díky té situaci se smějeme (hahaha) | fun = a situation because of which we laugh (haha)
+legrační film | a funny film
+snad = doufám, asi | snad = I hope, probably
+vůbec = 0 % | vůbec = 0 % (not at all)
+plakat kvůli něčemu | to cry because of something
+smát se komu, čemu | to laugh at somebody, something
+## Stories, jokes and verbs with the dative
+historka = příběh | a story = a tale
+„Jak jsem šel s babičkou do divadla“ | "How I went to the theatre with my grandmother"
+vtip = když říkám vtip, plán je, že se budeme smát | a joke = when I tell a joke, the plan is that we will laugh
+podobat se komu, čemu = vypadat jako kdo, co | to resemble somebody, something = to look like somebody, something
+Podobám se svému tatínkovi. | I look like my dad.
+věřit komu, čemu | to believe somebody, something
+## Plural forms of people and the dative plural
+kolegové, muži – kolegů, mužů – kolegům, mužům – kolegy, kamarády – kolezích, mužích – s kým, čím | colleagues, men: nominative -ové; genitive -ů; dative -ům; accusative colleagues, friends; locative kolezích, mužích; with whom, with what
+## The dative plural: a table
+mým, tvým, svým (starým, inteligentním), jeho, její, našim, vašim, jejich | my, your, own (old, intelligent), his, her, our, your, their
+Podobáme se… Věřím… Omlouvám se… Děkuju… Rozumíte… Blahopřeju… Gratuluje… | We resemble… I believe… I apologise to… I thank… Do you understand… I congratulate… He / she congratulates…
+Počítač leží / je naproti… kvůli, díky | The computer lies / is opposite… because of, thanks to
+ům | masculine: ům
+ám, ím, em | feminine: ám, ím, em
+ům, ím | neuter: ům, ím
+lidem | people
+dětem | children
+Díky těm důležitým e-mailům máme vyřízené všechny dokumenty. | Thanks to those important e-mails we have all the documents settled.
+Věřím těm svým vlastním názorům. | I believe those opinions of my own.
+Díky podepsaným smlouvám pracuju. | Thanks to signed contracts I work.
+Věřím těm profesionálním učebnicím. | I trust those professional textbooks.
+Díky rychlým e-mailům máme všechny informace. | Thanks to fast e-mails we have all the information.
+Gratuluju těm novým cizincům k úspěšnému složení zkoušky. | I congratulate those new foreigners on passing the exam.
+Nerozumím těm vašim obtížným formulářům. | I do not understand those difficult forms of yours.
+Nerozumím těm cizím slovům. Nerozumím těm anglickým slovům. | I do not understand those foreign words. I do not understand those English words.
+Nerozumím těm moudrým policistkám. | I do not understand those wise policewomen.
+Kvůli těm (našim) velkým problémům nemůžu spát. | Because of those (our) big problems I cannot sleep.
+Děkuju těm pozorným politikům. | I thank those attentive politicians.
+Omlouvám se těm vašim milým učitelkám. | I apologise to those nice teachers of yours.
+Nerozumím těm (jejich) složitým textům. | I do not understand those (their) complicated texts.
+Nerozumím těm novým značkám. | I do not understand those new signs.
+Rozumíte těm zahraničním filmům? Firmám? | Do you understand those foreign films? Companies?
+Děkuju těm hezkým a poctivým ekonomkám. | I thank those beautiful and honest economists.
+Rozumíte těm jeho milostným / historickým dopisům? | Do you understand those love / historical letters of his?
 `;
 const CLASS_NOTES = {};
 { let sections;

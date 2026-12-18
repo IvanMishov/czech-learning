@@ -11,8 +11,24 @@ const W3 = 'The dative singular: -ovi or -u for masculine, -ě or -i for feminin
 const W6 = 'The locative singular: usually -u or -ě, with -i after soft consonants. Adjectives take -ém or -é.';
 const W4 = 'The accusative: feminine -a becomes -u and -e becomes -i; masculine people and animals take -a or -e.';
 const W2 = 'The genitive singular: -a or -u for masculine, -y or -e for feminine, -a for neuter. Adjectives take -ého or -é.';
+const WD = 'The dative plural: -ům for masculine and neuter, -ám, -ím or -em for feminine. Adjectives take -ým or -ím.';
 const WP = 'The past: -l, -la, -lo, -li, matching the subject, plus jsem, jsi, jsme or jste for I, you, we.';
 const HOMEWORK = [
+['2026-12-18', [
+  Book('PS', 139, '2', 'Dative plural: complete the exercise on pages 139–140.', [], WD),
+  Book('PS', 119, '3a, 3b', 'Conjugate the verbs that take the dative.', [], WD),
+  Link('Jingle Bells in Czech (Rolničky)', 'https://youtu.be/zDmDajW0-5o'),
+  Write('Rolničky: the attachment with the carol text was not opened. Write two sentences about Christmas with words from the class: rolničky, sněhová vločka, vánoční stromeček.', 2, 'Na vánočním stromečku jsou rolničky. Venku padají sněhové vločky.', [['rolničk', 'vločk', 'stromeč']]),
+  Drill('Extra practice: dative plural', 'g:Dative plural', 'c:3')]],
+['2026-12-17', [
+  Book('U', 435, '7', 'Adverb or adjective: complete the exercise.'),
+  Book('PS', 130, '1', 'Declension: complete the exercise.'),
+  Link('Plural declension (rajčata and zvířata are special categories)', 'https://www.czechonlinetutor.com/cz/cesky-online/ckzk2-l07-s072-c01'),
+  Link('Verbs of motion', 'ww:cs/resource/11542785/čeština-pro-cizince/slovesa-pohybu'),
+  Drill('Extra practice: adjective or adverb', 'g:Adjective or adverb', 'g:Motion verbs: now or often')]],
+['2026-12-16', [
+  Book('U', 433, '3, 5', 'Revision: do exercises 3 and 5 on pages 433–434.'),
+  Book('U', 466, '3a, 3b', 'Read the text and work with it: exercises 3a and 3b.')]],
 ['2026-12-15', [
   Link('Housing: vocabulary', 'la:pu9bxk3sc20'),
   Link('House: vocabulary', 'ww:cs/resource/29790195/dům-house'),

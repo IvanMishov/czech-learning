@@ -430,6 +430,50 @@ automechanik = car mechanic :: Opravuje auta. :: Someone who repairs cars. :: *A
 revizor = ticket inspector :: Kontroluje jízdenky v MHD. :: Someone who checks tickets on public transport. :: *Revizor* chce vidět jízdenku. :: The inspector wants to see my ticket.
 # Travel and weather
 MHD = public transport :: Městská hromadná doprava: autobus, tramvaj, metro. :: City public transport: bus, tram, underground. :: Do práce jezdím *MHD*. :: I go to work by public transport.
+# Home
+pronajmout = to rent out / to let :: Dát byt někomu za peníze. Nedokonavé: pronajímat. :: To give a flat to someone for money. Imperfective: pronajímat. :: Chci *pronajmout* druhý pokoj. :: I want to rent out the second room.
+pronajmout si = to rent (for yourself) :: Vzít byt nebo dům na čas a platit nájemné. :: To take a flat for a time and pay rent. :: Chci si *pronajmout* byt v Praze. :: I want to rent a flat in Prague.
+pronajímatel = landlord :: Člověk, kterému patří byt a pronajímá ho. :: The person who owns a flat and rents it out. :: *Pronajímatel* tam nebydlí. :: The landlord does not live there.
+realitní kancelář = estate agency :: Firma, která prodává a pronajímá byty a domy. :: A firm that sells and rents flats and houses. :: Byt hledáme přes *realitní kancelář*. :: We are looking for a flat through an estate agency.
+makléř = estate agent / broker :: Člověk, který pomáhá najít byt nebo dům. :: A person who helps to find a flat or house. :: *Makléř* nám poslal fotografie. :: The agent sent us photographs.
+zařízený = furnished :: V bytě je nábytek, lednička a pračka. Opak: nezařízený. :: There is furniture, a fridge and a washing machine. Opposite: nezařízený. :: Je to *zařízený* byt. :: It is a furnished flat.
+nezařízený = unfurnished :: V bytě není nábytek. :: There is no furniture in the flat. :: Hledáme *nezařízený* byt. :: We are looking for an unfurnished flat.
+rozpočet = budget :: Kolik peněz můžu utratit. :: How much money one can spend. :: Jaký máte *rozpočet*? :: What is your budget?
+poplatky = fees / utility charges :: Peníze za elektřinu, plyn a internet. :: Money for electricity, gas and internet. :: Nájem je bez *poplatků*. :: The rent is without fees.
+kobereček = small rug / mat :: Malý koberec. :: A small carpet. :: Před postelí je *kobereček*. :: There is a small rug in front of the bed.
+rohožka = doormat :: Leží před dveřmi. :: It lies in front of the door. :: Boty čistím o *rohožku*. :: I clean my shoes on the doormat.
+manželská postel = double bed :: Velká postel pro dva lidi. :: A big bed for two people. :: V ložnici je *manželská postel*. :: There is a double bed in the bedroom.
+sporák = cooker / stove :: Spotřebič, na kterém vaříme a pečeme. :: An appliance for cooking and baking. :: Polévka je na *sporáku*. :: The soup is on the stove.
+umyvadlo = washbasin :: Myjeme si v něm ruce. :: We wash our hands in it. :: Ruce si myju v *umyvadle*. :: I wash my hands in the washbasin.
+vana = bath / bathtub :: Velká nádoba na koupání. :: A big container for bathing. :: Večer ležím ve *vaně*. :: In the evening I lie in the bath.
+sprchový kout = shower cubicle :: Malý prostor, kde se sprchujeme. :: A small space where we shower. :: V koupelně je *sprchový kout*. :: There is a shower cubicle in the bathroom.
+houpačka = swing :: Dítě na ní sedí a houpe se. :: A child sits on it and swings. :: Děti jsou na *houpačce*. :: The children are on the swing.
+plot = fence :: Stojí kolem zahrady. :: It stands around a garden. :: Kolem domu je vysoký *plot*. :: There is a high fence around the house.
+# Health and people
+těhotná = pregnant :: Žena, která čeká dítě. :: A woman who is expecting a baby. :: Moje sestra je *těhotná*. :: My sister is pregnant.
+čekat dítě = to expect a baby :: Říkáme to o ženě nebo o páru. :: We say it of a woman or a couple. :: Manželé *čekají dítě*. :: The couple is expecting a baby.
+ženatý = married (man) :: Muž, který má manželku. :: A man who has a wife. :: Můj bratr je *ženatý*. :: My brother is married.
+šikovný = skilful / clever with hands :: Umí dělat věci dobře. :: Someone who does things well. :: Petr je moc *šikovný*. :: Petr is very skilful.
+sluší = it suits :: Něco vypadá na někom hezky. :: Something looks good on someone. :: Ta mikina ti *sluší*. :: That sweatshirt suits you.
+podobat se = to resemble / to look like :: Vypadat jako někdo jiný. Patří k němu dativ. :: To look like someone else. It takes the dative. :: *Podobám se* svému tatínkovi. :: I look like my dad.
+vadit = to bother / to mind :: Něco se nám nelíbí a překáží nám. Patří k němu dativ. :: Something is not pleasant for us. It takes the dative. :: Hlasitá hudba mi *vadí*. :: Loud music bothers me.
+blahopřát = to congratulate :: Říct někomu, že máme radost z jeho úspěchu. Patří k němu dativ. :: To tell someone we are glad of their success. It takes the dative. :: *Blahopřeju* vám k narozeninám. :: I congratulate you on your birthday.
+plakat = to cry :: Z očí tečou slzy. :: Tears run from the eyes. :: Dítě *pláče* kvůli hračce. :: The child is crying because of a toy.
+# Film and theatre
+vstupné = entrance fee :: Peníze za lístek nebo vstupenku. :: Money for a ticket. :: *Vstupné* na film je sto korun. :: The entrance fee for the film is a hundred crowns.
+legrace = fun :: Situace, při které se smějeme. :: A situation that makes us laugh. :: S tebou je vždycky *legrace*. :: It is always fun with you.
+legrační = funny :: Takový, že se smějeme. :: Making us laugh. :: To byl *legrační* film. :: That was a funny film.
+historka = story / anecdote :: Krátký příběh o tom, co se stalo. :: A short story about something that happened. :: Dědeček vypráví *historky*. :: Grandfather tells stories.
+žánr = genre :: Druh filmu nebo knihy. :: A kind of film or book. :: Jaký filmový *žánr* máš rád? :: Which film genre do you like?
+dokumentární film = documentary :: Film o skutečných lidech a událostech. :: A film about real people and events. :: Večer jsme viděli *dokumentární film*. :: In the evening we watched a documentary.
+animovaný film = animated film :: Film z kreslených obrázků. :: A film made of drawings. :: Děti mají rády *animované filmy*. :: Children like animated films.
+představení = performance / show :: Divadelní hra, opera nebo balet na jevišti. :: A play, opera or ballet on a stage. :: Dnes večer je *představení*. :: There is a performance tonight.
+činohra = drama / play :: Divadlo, kde herci hrají a mluví. :: Theatre where actors act and speak. :: Mám rád *činohru* i balet. :: I like both plays and ballet.
+# Christmas
+rolnička = small bell :: Malý zvonek, který cinká. :: A small bell that jingles. :: Sáně mají *rolničky*. :: The sleigh has bells.
+sněhová vločka = snowflake :: Malá bílá část sněhu. :: A small white piece of snow. :: Na okně je *sněhová vločka*. :: There is a snowflake on the window.
+parohy = antlers :: Mají je jeleni na hlavě. :: Deer have them on their heads. :: Sob má velké *parohy*. :: The reindeer has big antlers.
+čelenka = headband :: Nosíme ji ve vlasech. :: We wear it in our hair. :: Má vánoční *čelenku* s parohy. :: She has a Christmas headband with antlers.
 `.split('\n')) {
   if (l.startsWith('# ')) { const [name, dates] = l.slice(2).split(' @ '); topic = name; if (!WORD_TOPICS.some(t => t.name === name)) WORD_TOPICS.push({ name, dates }); continue; }
   if (!l.includes(' :: ')) continue;
