@@ -453,5 +453,15 @@ const CLASS_LINKS = {
    "dativ plurálu: vyberte správnou formu",
    "https://wordwall.net/cs/resource/81300962/dativ-plur%C3%A1lu-vyberte-spr%C3%A1vnou-formu-a-potom-utvo%C5%99te-podobnou"
   ]
+ ],
+ "2026-12-18": [
+  [
+   "oblečení do divadla",
+   "https://www.facebook.com/reel/940988064678012"
+  ],
+  [
+   "boty - slovní zásoba",
+   "https://www.czechstepbystep.cz/cyklistika-2-2"
+  ]
  ]
 };

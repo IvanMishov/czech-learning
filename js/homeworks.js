@@ -13,7 +13,14 @@ const W4 = 'The accusative: feminine -a becomes -u and -e becomes -i; masculine 
 const W2 = 'The genitive singular: -a or -u for masculine, -y or -e for feminine, -a for neuter. Adjectives take -ého or -é.';
 const WD = 'The dative plural: -ům for masculine and neuter, -ám, -ím or -em for feminine. Adjectives take -ým or -ím.';
 const WP = 'The past: -l, -la, -lo, -li, matching the subject, plus jsem, jsi, jsme or jste for I, you, we.';
+const WI = 'The instrumental plural: -y or -i for masculine, -ami, -emi or -ěmi for feminine, and -y, -i or -ími for neuter. Adjectives take -ými or -ými / -ími.';
 const HOMEWORK = [
+['2026-12-21', [
+  Book('U', 505, '4a, 4b', 'The National Theatre: read the text and work with it. Exercise 4c is voluntary.'),
+  Book('U', 507, '5', 'The National Theatre: complete exercise 5.'),
+  Book('PS', 141, '2', 'Instrumental plural: complete the exercise.', [], WI),
+  Link('Vocabulary: culture (theatre)', 'ww:resource/99155236/kultura-slovní-zásoba'),
+  Drill('Extra practice: instrumental plural', 'g:Instrumental plural', 'c:7')]],
 ['2026-12-18', [
   Book('PS', 139, '2', 'Dative plural: complete the exercise on pages 139–140.', [], WD),
   Book('PS', 119, '3a, 3b', 'Conjugate the verbs that take the dative.', [], WD),

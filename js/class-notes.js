@@ -3281,6 +3281,137 @@ Nerozumím těm novým značkám. | I do not understand those new signs.
 Rozumíte těm zahraničním filmům? Firmám? | Do you understand those foreign films? Companies?
 Děkuju těm hezkým a poctivým ekonomkám. | I thank those beautiful and honest economists.
 Rozumíte těm jeho milostným / historickým dopisům? | Do you understand those love / historical letters of his?
+# 2026-12-18
+## One sentence in many ways: vstávat v 7 hodin
+Ráno vstávám v 7 hodin. | In the morning I get up at 7.
+Obvykle vstávám v 7 hodin. | Usually I get up at 7.
+Nerada vstávám v 7 hodin ráno. | I do not like getting up at 7 in the morning.
+Musím vstávat v 7 hodin ráno. (kvůli práci) | I have to get up at 7 in the morning. (because of work)
+Musím vstávat brzo ráno. | I have to get up early in the morning.
+Zítra vstanu v 7 hodin ráno. (perfektivní) | Tomorrow I will get up at 7 in the morning. (perfective)
+Včera jsem vstal / vstával v 7 hodin ráno. | Yesterday I got up at 7 in the morning.
+Minulý měsíc jsem každý den vstával v 7 hodin ráno. | Last month I got up at 7 every day.
+Budu vstávat v 7 hodin. | I will be getting up at 7.
+Včera jsem nevstával v 7 hodin. | Yesterday I did not get up at 7.
+Zítra nebudu vstávat v 7 hodin. | Tomorrow I will not get up at 7.
+Jestli vstanu v 7 hodin, stihnu (auto)bus. | If I get up at 7, I will catch the (auto)bus.
+Když vstanu v 7 hodin, budu mít čas na snídani. | When I get up at 7, I will have time for breakfast.
+Je pro mě těžké vstávat v 7 hodin. | It is hard for me to get up at 7.
+Nikdy nevstávám v 7 hodin ráno. | I never get up at 7 in the morning.
+Už mě unavuje vstávat každý den v 7 hodin ráno. | I am already tired of getting up at 7 every morning.
+Už mě nebaví… | I am already fed up with…
+Jsem unavený, protože vstávám každý den v 7 hodin. | I am tired because I get up at 7 every day.
+## Time words and famous people
+letos = tento rok | this year
+(v)loni = minulý rok | last year
+slavný člověk = celebrita | a famous person = a celebrity
+strávit / trávit někde čas | to spend time somewhere (perfective / imperfective)
+## Film, fans and boredom
+Ve skutečnosti | In fact / in reality
+Film byl natočený podle skutečné události. | The film was made from a real event.
+Mstít svého otce / mstít se za svého otce | To avenge one's father
+fanoušek | a fan
+Ty filmy jsou pro nás nudné. | Those films are boring for us.
+Ty filmy nás nudí. | Those films bore us.
+My se u těch filmů nudíme. | We are bored at those films.
+Chce být / se stát herečkou a (chce) hrát v komedii. | She wants to be / become an actress and (wants) to play in a comedy.
+a nezajímá ho drama / nezajímají ho dramatické filmy, protože ho nudí. | and drama does not interest him / dramatic films do not interest him, because they bore him.
+Nebaví ho historické filmy. | Historical films do not entertain him.
+loutkové divadlo = loutka (Spejbl a Hurvínek) | puppet theatre = a puppet (Spejbl and Hurvínek)
+## Films in the cinema or at home
+filmy v kině | films in the cinema
+filmy doma | films at home
+výhody: velká obrazovka, promítací plátno | advantages: a big screen, a projection screen
+nový film = premiéra (F) | a new film = a premiere (feminine)
+speciální událost (výročí, narozeniny, rande) | a special event (an anniversary, a birthday, a date)
+společenská událost | a social event
+nevýhody: v kině může být hodně lidí | disadvantages: there can be a lot of people in the cinema
+nevíš, kdo bude sedět vedle tebe | you do not know who will sit next to you
+bude mě rušit = křičet, dělat zvuky / hluk | he will disturb me = shout, make sounds / noise
+nemůžu zastavit film | I cannot stop the film
+musím platit | I have to pay
+výhody doma: jsem sám, nikdo mě neruší | advantages at home: I am alone, nobody disturbs me
+můžu ležet na posteli / v posteli | I can lie on the bed / in bed
+zdarma | free of charge
+přerušit / dát pauzu / stopnout film | to interrupt / pause / stop the film
+něco si vzít z lednice | to take something from the fridge
+obléknu si komfortní oblečení (pyžamo) | I will put on comfortable clothes (pyjamas)
+nevýhody doma: nemáš imax | disadvantages at home: you do not have IMAX
+dívám se na „staré“ filmy | I watch "old" films
+## Instrumental plural
+oblečení do divadla | clothes for the theatre (a video link)
+SEŘAĎTE malý příběh a na obrázcích najděte slovíčka z textu > Koho / co najdeme v divadle? | PUT a little story in order and find the words from the text in the pictures > Whom / what do we find in the theatre?
+O přestávce si koupíme něco dobrého k pití a k jídlu. | In the interval we will buy something good to drink and eat.
+Najdeme řadu a svá sedadla a posadíme se. | We will find the row and our seats and sit down.
+Když vejdeme do divadla, najdeme šatnu, kde si odložíme kabát / bundu / čepici. | When we walk into the theatre, we will find the cloakroom, where we will leave our coat / jacket / cap.
+Až skončí divadelní představení, zatleskáme hercům, vyjdeme ze sálu, vyzvedneme si věci v šatně a odejdeme z divadla. | When the performance ends, we will clap for the actors, leave the hall, pick up our things in the cloakroom and leave the theatre.
+Když začne představení, zvedne se opona. | When the performance starts, the curtain goes up.
+Uvaděčka zkontroluje lístky - vstupenky, jestli sedíme v lóži, na balkoně nebo v hledišti dole a pak vejdeme do sálu. | The usher checks the tickets, whether we sit in a box, on the balcony or in the stalls downstairs, and then we walk into the hall.
+Díváme se na herce, jak na jevišti hrají hru. | We watch the actors play the play on the stage.
+C, F, B, E, G, A, D | The correct order of the story: C, F, B, E, G, A, D
+tleskat - zatleskat | to clap (imperfective - perfective)
+uvaděčka, šatna, hlediště a sál | the usher, the cloakroom, the auditorium and the hall (the pictures)
+## The instrumental plural: a table
+těmi | the demonstrative pronoun: těmi (with those)
+studenty, sešity, s titulky | masculine hard nouns: students, notebooks, with subtitles
+muži, pokoji | masculine soft nouns: men, rooms
+tvrdý + y | hard ending: + y
+měkk. + i | soft ending: + i
+ženami, s holkami | feminine nouns in -a: women, with girls
+židlemi, skříněmi | feminine nouns in -e: chairs, wardrobes
+a + mi | -a + mi
+e / ě + mi | -e / -ě + mi
+měkk. + emi / ěmi | soft: + emi / ěmi
+místnostmi | feminine nouns ending in a consonant: rooms
+tvrdý + mi | hard: + mi
+maminka | maminka (the -mi- inside is only an example of the sound)
+městy, moři, náměstími | neuter nouns: towns, seas, squares
+M + F | masculine and feminine endings; neuter nouns follow masculine and feminine
+o > y | o > y (město > městy)
+e > i | e > i (moře > moři)
+í + mi | í + mi (náměstí > náměstími)
+## Instrumental plural with s and mezi
+Povídám si se sestřenicemi. | I chat with my cousins.
+Scházím se se syny. | I meet my sons.
+Sejdu se se zákaznicemi. | I will meet the customers.
+Petr a Pavel se rozejdou s kolegyněmi. | Petr and Pavel will break up with their colleagues.
+Rozloučíme se s novinářkami. | We will say goodbye to the journalists.
+Mluvím se zubaři. | I talk with dentists.
+Sejdu se s advokáty. | I will meet the lawyers.
+Sejdu se se sousedkami. | I will meet the neighbours.
+Sejdu se s politiky a udělám s nimi rozhovor. | I will meet the politicians and do an interview with them.
+Mluvili jsme s hasiči. | We spoke with the firefighters.
+hasiči [z. hasiči] | firefighters (the pronunciation is with z)
+Mluvím s učitelkami. | I talk with the teachers.
+Scházím se s kuchaři. | I meet the cooks.
+Mluvíme se servírkami. | We talk with the waitresses.
+Scházím se s pošťáky. | I meet the postmen.
+## Fill in the instrumental plural
+Mezi postelemi (postel) je noční stolek. | Between the beds is a bedside table.
+Přemýšlím nad místy (místo) v jižní Evropě. | I am thinking about places in southern Europe.
+Mám problém s jejími negativními vlastnostmi (vlastnost). | I have a problem with her negative qualities.
+Moje postel je mezi dvěma skříněmi (skříň). | My bed is between two wardrobes.
+Nevím, které náměstí navštívím, rozhoduju se mezi třemi náměstími. | I do not know which square I will visit; I am choosing between three squares.
+Jaký je rozdíl mezi těmi divadly? (divadlo) | What is the difference between those theatres?
+Nákupní centrum je až za těmi dvěma dětskými hřišti (hřiště). | The shopping centre is only behind those two children's playgrounds.
+## Special cases of the instrumental plural
++ prepozice | with a preposition
+vlastnost, místnost, schopnost, kost, vlhkost | a quality, a room, an ability, a bone, humidity (feminine nouns ending in a consonant: + mi)
+moře > s těmi moři | sea > with those seas
+letiště > těmi letišti | airport > those airports
+parkoviště > Ten dům je mezi dvěma parkovišti. | car park > The house is between two car parks.
+báseň > Jsem spokojený s básněmi. | poem > I am satisfied with the poems.
+skříň > mezi skříněmi | wardrobe > between wardrobes
+sukně > Tričko je pod sukněmi. | skirt > The T-shirt is under the skirts.
+višeň, třešeň > Jaký je rozdíl mezi višněmi a třešněmi? | sour cherry, sweet cherry > What is the difference between sour cherries and sweet cherries?
+tramvaj > Jezdím do práce tramvajemi. | tram > I go to work by trams.
+kancelář > Co je nad těmi kancelářemi (ve 4. patře)? | office > What is above those offices (on the 4th floor)?
+## Shoes, clothes and jewellery
+boty - slovní zásoba | shoes - vocabulary (a link)
+kostým = převlek (Halloween, oslava) | a costume = a disguise (Halloween, a celebration)
+kostýmek = oblek pro ženu (sukně + sako; kalhoty + sako; šaty + sako), lodičky (boty na podpatku) | a lady's suit (skirt + jacket; trousers + jacket; dress + jacket), court shoes (shoes with a heel)
+společenský oblek (pro muže) = sako + kalhoty, společenské boty | a formal suit (for men) = jacket + trousers, formal shoes
+náušnice, náhrdelník na krk, náramek na ruku | earrings, a necklace for the neck, a bracelet for the hand
 `;
 const CLASS_NOTES = {};
 { let sections;

@@ -248,6 +248,22 @@ const GRAMMAR = [
 ['Plural people','Naši doktoři jsou {staří}. (old)','starý','R changes to ř in the plural of people: staří.',['starí','staré','starý'],1],
 ['Plural people','To jsou {drazí} kolegové. (dear)','drahý','H changes to z: drazí.',['drahí','drahé','drahý'],1],
 
+['Instrumental plural','Povídám si se {sestřenicemi}. (cousins)','sestřenice','Feminine nouns in -e take -emi in the instrumental plural.',['sestřenicí','sestřenicích','sestřenici'],7],
+['Instrumental plural','Sejdu se se {zákaznicemi}. (customers)','zákaznice','S takes the instrumental; -ice becomes -icemi.',['zákaznicí','zákaznicích','zákaznice'],7],
+['Instrumental plural','Mluvím s {učitelkami}. (teachers)','učitelka','Feminine nouns in -a take -ami in the instrumental plural.',['učitelkách','učitelkám','učitelky'],7],
+['Instrumental plural','Sejdu se s {politiky}. (politicians)','politik','Hard masculine nouns take -y: politici > s politiky.',['politici','politikům','politikách'],7],
+['Instrumental plural','Mluvili jsme s {hasiči}. (firefighters)','hasič','Soft masculine nouns take -i: s hasiči.',['hasiče','hasičů','hasičích'],7],
+['Instrumental plural','Tričko je pod {sukněmi}. (skirts)','sukně','Feminine nouns in -ně take -ěmi: sukněmi.',['sukněma','sukní','sukněch'],7],
+['Instrumental plural','Mám problém s jejími negativními {vlastnostmi}. (qualities)','vlastnost','Feminine nouns ending in a consonant take -mi: vlastnostmi.',['vlastnosti','vlastností','vlastnostech'],7],
+['Instrumental plural','Rozhoduju se mezi třemi {náměstími}. (squares)','náměstí','Neuter nouns in -í take -ími in the instrumental plural.',['náměstím','náměstích','náměstí'],7],
+['Instrumental plural','Jaký je rozdíl mezi těmi {divadly}? (theatres)','divadlo','Neuter nouns in -o take -y: divadly.',['divadlech','divadlům','divadla'],7],
+['Instrumental plural','Nákupní centrum je za těmi dvěma dětskými {hřišti}. (playgrounds)','hřiště','Neuter nouns in -ě take -i: hřišti.',['hřištěmi','hřištích','hřišť'],7],
+['Instrumental plural','Jezdím do práce {tramvajemi}. (trams)','tramvaj','Feminine nouns in -j take -emi: tramvajemi.',null,7],
+['Instrumental plural','Jaký je rozdíl mezi {višněmi} a třešněmi? (cherries)','višeň','Feminine nouns in -eň take -ěmi: višněmi.',null,7],
+['Instrumental plural','Co je nad těmi {kancelářemi}? (offices)','kancelář','Feminine nouns in -ř take -emi: kancelářemi.',null,7],
+['Film and theatre','Ty filmy mě {nudí}. (bore)','nudit','Nudit means to bore: films bore me.',['baví','zajímají','nudím']],
+['Film and theatre','Když začne představení, zvedne se {opona}. (curtain)','opona','The curtain in a theatre is opona.',['šatna','lóže','jeviště']],
+
 ];
 // English to Czech, for writing: [english, [accepted], reason]
 const SENTENCES = [

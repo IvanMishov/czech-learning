@@ -469,11 +469,49 @@ dokumentární film = documentary :: Film o skutečných lidech a událostech. :
 animovaný film = animated film :: Film z kreslených obrázků. :: A film made of drawings. :: Děti mají rády *animované filmy*. :: Children like animated films.
 představení = performance / show :: Divadelní hra, opera nebo balet na jevišti. :: A play, opera or ballet on a stage. :: Dnes večer je *představení*. :: There is a performance tonight.
 činohra = drama / play :: Divadlo, kde herci hrají a mluví. :: Theatre where actors act and speak. :: Mám rád *činohru* i balet. :: I like both plays and ballet.
+fanoušek = fan :: Člověk, kterému se něco moc líbí, třeba film nebo fotbal. :: A person who loves something, for example a film or football. :: Můj bratr je velký *fanoušek* Slavie. :: My brother is a big fan of Slavia.
+ve skutečnosti = in fact / in reality :: Tak, jak to opravdu je. :: The way it really is. :: *Ve skutečnosti* je ten hrad menší. :: In reality the castle is smaller.
+skutečná událost = real event :: Něco, co se opravdu stalo. :: Something that really happened. :: Film je podle *skutečné události*. :: The film is based on a real event.
+mstít se = take revenge / avenge :: Chtít někomu ublížit za to, co udělal. :: To want to hurt somebody for what he did. :: Chce se *mstít* za svého otce. :: He wants to avenge his father.
+nudit = bore :: Když něco nudí, není to zajímavé. :: When something bores you, it is not interesting. :: Ty filmy mě *nudí*. :: Those films bore me.
+nudit se = be bored :: Nemít co dělat a nic nás nebaví. :: Having nothing to do and nothing entertains us. :: U toho filmu jsem se *nudil*. :: I was bored during that film.
+nudný = boring :: Takový, že nás nic nezajímá. :: Nothing about it interests us. :: Ten film byl *nudný*. :: The film was boring.
+baví mě = I enjoy / entertains me :: Něco se mi líbí a dělám to rád. :: I like something and enjoy doing it. :: Nebaví ho historické *filmy*. :: Historical films do not entertain him.
+loutka = puppet :: Hračka, kterou vodíme na provázcích. :: A toy that is moved on strings. :: Hurvínek je česká *loutka*. :: Hurvínek is a Czech puppet.
+loutkové divadlo = puppet theatre :: Divadlo, kde místo herců hrají loutky. :: A theatre where puppets act instead of actors. :: Děti rády chodí do *loutkového divadla*. :: Children like going to the puppet theatre.
+letos = this year :: Tento rok. :: The present year. :: *Letos* pojedu na hory. :: This year I will go to the mountains.
+loni = last year :: Minulý rok. :: The year before this one. :: *Loni* jsem byl v Praze. :: Last year I was in Prague.
+celebrita = celebrity :: Slavný člověk. :: A famous person. :: Na ulici jsme potkali *celebritu*. :: We met a celebrity in the street.
+strávit čas = spend time :: Být někde nebo něco dělat po nějakou dobu. :: To be somewhere or do something for some time. :: Víkend jsme *strávili* na chatě. :: We spent the weekend at the cottage.
+plátno = screen / canvas :: V kině na něj promítají film. :: In a cinema the film is shown on it. :: V kině je velké *plátno*. :: There is a big screen in the cinema.
+přerušit film = pause a film :: Zastavit film a pokračovat později. :: To stop the film and go on later. :: Doma můžu film *přerušit*. :: At home I can pause the film.
+komfortní = comfortable :: Příjemný a pohodlný. :: Pleasant and easy to live in. :: Mám *komfortní* oblečení. :: I have comfortable clothes.
+pyžamo = pyjamas :: Oblečení na spaní. :: Clothes for sleeping. :: Večer si obléknu *pyžamo*. :: In the evening I put on my pyjamas.
+rande = date :: Schůzka dvou lidí, kteří se mají rádi. :: A meeting of two people who like each other. :: Dneska večer mám *rande*. :: Tonight I have a date.
+výročí = anniversary :: Den, kdy se stalo něco důležitého před lety. :: The day when something important happened years ago. :: Dnes slavíme *výročí* svatby. :: Today we celebrate our wedding anniversary.
+přestávka = interval / break :: Krátká pauza mezi dvěma částmi. :: A short pause between two parts. :: O *přestávce* si koupíme kávu. :: In the interval we will buy a coffee.
+šatna = cloakroom :: Místo, kde necháme kabát. :: A place where we leave our coat. :: V *šatně* si odložíme bundu. :: We leave our jacket in the cloakroom.
+opona = curtain (theatre) :: Velká látka před jevištěm. :: A big cloth in front of the stage. :: Když začne hra, zvedne se *opona*. :: When the play starts, the curtain goes up.
+uvaděčka = usher :: Žena, která v divadle kontroluje lístky. :: A woman who checks tickets in a theatre. :: *Uvaděčka* nám ukázala sedadla. :: The usher showed us our seats.
+lóže = box (theatre) :: Malý oddělený prostor v divadle. :: A small separate space in a theatre. :: Sedíme v *lóži*. :: We are sitting in a box.
+hlediště = auditorium / stalls :: Místo v divadle, kde sedí diváci. :: The place in a theatre where the audience sits. :: *Hlediště* je plné lidí. :: The auditorium is full of people.
+jeviště = stage :: Místo v divadle, kde hrají herci. :: The place in a theatre where actors perform. :: Herci stojí na *jevišti*. :: The actors are standing on the stage.
+sál = hall :: Velká místnost pro hodně lidí. :: A big room for many people. :: Vejdeme do *sálu*. :: We walk into the hall.
+tleskat / zatleskat = clap :: Bít rukama o sebe, když se nám něco líbí. :: To hit your hands together when you like something. :: Diváci *zatleskali* hercům. :: The audience applauded the actors.
+stihnout = catch / make it in time :: Přijít včas, třeba na vlak. :: To arrive in time, for example for a train. :: Jestli vstanu brzo, *stihnu* autobus. :: If I get up early, I will catch the bus.
 # Christmas
 rolnička = small bell :: Malý zvonek, který cinká. :: A small bell that jingles. :: Sáně mají *rolničky*. :: The sleigh has bells.
 sněhová vločka = snowflake :: Malá bílá část sněhu. :: A small white piece of snow. :: Na okně je *sněhová vločka*. :: There is a snowflake on the window.
 parohy = antlers :: Mají je jeleni na hlavě. :: Deer have them on their heads. :: Sob má velké *parohy*. :: The reindeer has big antlers.
 čelenka = headband :: Nosíme ji ve vlasech. :: We wear it in our hair. :: Má vánoční *čelenku* s parohy. :: She has a Christmas headband with antlers.
+# Dressing up @ 18. 12.
+kostým = costume :: Oblečení, kterým se převlékneme, třeba na Halloween. :: Clothes you dress up in, for example at Halloween. :: Na oslavu si vezmu *kostým*. :: I will wear a costume to the party.
+kostýmek = lady's suit :: Ženský oblek: sukně nebo kalhoty a sako. :: A woman's suit: a skirt or trousers and a jacket. :: Do práce nosím *kostýmek*. :: I wear a suit to work.
+společenský oblek = formal suit :: Sako a kalhoty pro muže na důležité chvíle. :: A jacket and trousers for men on important occasions. :: Na svatbu potřebuju *společenský oblek*. :: I need a formal suit for the wedding.
+lodičky = court shoes :: Ženské boty na podpatku. :: Women's shoes with a heel. :: K šatům si vezmu *lodičky*. :: With the dress I will wear court shoes.
+náušnice = earrings :: Šperky, které nosíme na uších. :: Jewellery we wear on our ears. :: Dostala jsem nové *náušnice*. :: I got new earrings.
+náhrdelník = necklace :: Šperk, který nosíme na krku. :: Jewellery we wear on the neck. :: Má zlatý *náhrdelník*. :: She has a gold necklace.
+náramek = bracelet :: Šperk, který nosíme na ruce. :: Jewellery we wear on the wrist. :: Na ruce má stříbrný *náramek*. :: She wears a silver bracelet on her hand.
 `.split('\n')) {
   if (l.startsWith('# ')) { const [name, dates] = l.slice(2).split(' @ '); topic = name; if (!WORD_TOPICS.some(t => t.name === name)) WORD_TOPICS.push({ name, dates }); continue; }
   if (!l.includes(' :: ')) continue;
