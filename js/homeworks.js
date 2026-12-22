@@ -15,6 +15,10 @@ const WD = 'The dative plural: -ům for masculine and neuter, -ám, -ím or -em 
 const WP = 'The past: -l, -la, -lo, -li, matching the subject, plus jsem, jsi, jsme or jste for I, you, we.';
 const WI = 'The instrumental plural: -y or -i for masculine, -ami, -emi or -ěmi for feminine, and -y, -i or -ími for neuter. Adjectives take -ými or -ými / -ími.';
 const HOMEWORK = [
+['2026-12-22', [
+  Link('Quiz: všichni, plural declension', 'ww:cs/resource/29354750/čeština-pro-cizince/všichni-pl-kvíz-skloňování'),
+  Link('Winter: listen to the podcast', 'https://open.spotify.com/episode/4HlOgbnO6Kwg2ThYpr7W1U'),
+  Drill('Extra practice: všichni, každý, žádný', 'g:Všichni, každý, žádný', 'g:Instrumental plural')]],
 ['2026-12-21', [
   Book('U', 505, '4a, 4b', 'The National Theatre: read the text and work with it. Exercise 4c is voluntary.'),
   Book('U', 507, '5', 'The National Theatre: complete exercise 5.'),

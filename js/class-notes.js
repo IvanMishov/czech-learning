@@ -3412,6 +3412,158 @@ kostým = převlek (Halloween, oslava) | a costume = a disguise (Halloween, a ce
 kostýmek = oblek pro ženu (sukně + sako; kalhoty + sako; šaty + sako), lodičky (boty na podpatku) | a lady's suit (skirt + jacket; trousers + jacket; dress + jacket), court shoes (shoes with a heel)
 společenský oblek (pro muže) = sako + kalhoty, společenské boty | a formal suit (for men) = jacket + trousers, formal shoes
 náušnice, náhrdelník na krk, náramek na ruku | earrings, a necklace for the neck, a bracelet for the hand
+# 2026-12-21
+## Culture and literature: music
+orchestr | an orchestra
+bubny, housle, violoncello | drums, violins, a cello
+flétna | a flute
+klasická hudba, vážná hudba | classical music, serious music
+rocková hudba | rock music
+elektrická kytara | an electric guitar
+bicí | the drums (a drum kit)
+proti | against
+porovnání | a comparison
+porovnat, srovnat | to compare
+## Adjectives made from nouns (exercise 2a)
+Pracujte podle vzoru. | Work from the model.
+Vzor: divadelní – představení – divadlo… | Model: theatrical – a performance – theatre…
+a) filmový: film, festival, herec, hrdina; filmová herečka, filmová postava | film (adjective): a film, a festival, an actor, a hero; a film actress, a film character
+b) hudební: hudba, festival, skladatel | music (adjective): music, a festival, a composer
+c) muzikálový: muzikál, (festival), herec | musical (adjective): a musical, a festival, an actor
+d) dnešní: dnes, dnešek (Mi), premiéra | today's: today, today (a masculine inanimate noun), a premiere
+e) baletní: balet, špičky = piškoty = boty pro balerínky (tanečnice baletu) | ballet (adjective): ballet, pointe shoes = shoes for ballerinas (female ballet dancers)
+f) operní: opera, zpěvačka, zpěvák, zpěv | opera (adjective): opera, a female singer, a male singer, singing
+g) hororový: horor, (film), příběh, hororové představení | horror (adjective): horror, a film, a story, a horror performance
+napínavý = jsem zvědavý, jak to dopadne, jaký bude konec | exciting = I am curious how it turns out and what the end will be
+c) Pracujte ve dvojicích. Odpovězte. | c) Work in pairs. Answer.
+## Instrumental plural of adjectives
+starý, stará, staré > ými | old > the ending -ými
+zahraniční, í, í > ími | foreign > the ending -ími
+perfektní, í, í > ími | perfect > the ending -ími
+zelená a černá oliva | a green and a black olive
+starými, zajímavými | with old, with interesting (hard adjectives: -ými)
+zahraničními, perfektními | with foreign, with perfect (soft adjectives: -ími)
+Židé z Egypta | the Jews from Egypt
+otrok, otroci | a slave, slaves
+otroctví (N) | slavery (a neuter noun)
+patnáct filmů | fifteen films
+patnáct set [patnácet] = 1500 | fifteen hundred = 1500; the t is not pronounced
+15, 100 | 15, 100 (the numbers in the picture)
+## Instrumental plural: practice sentences
+Jet autem. | To go by car.
+Zabývám se českými kurzy. | I am busy with Czech courses.
+Mluvím s hezkými profesorkami. | I talk with nice (female) professors.
+Seznámím se se zajímavými texty, malými syny, nudnými projekty, hezkými profesorkami. | I will get to know interesting texts, small sons, boring projects, nice (female) professors.
+Mluvím s osobními dárky. | I talk with personal presents.
+S narozeninovými dárky. | With birthday presents.
+Jsem spokojený s novými kvalitními botami. | I am satisfied with the new quality shoes.
+Jsem spokojená s anglickými učebnicemi. | I am satisfied with the English textbooks.
+S novými luxusními auty. | With new luxury cars.
+S vánočními nákupy. | With Christmas shopping.
+S chytrými profesory. | With clever professors.
+S krásnými voňavými kytkami. | With beautiful fragrant flowers.
+S velkými poslušnými psy. | With big obedient dogs.
+S čistými bazény. | With clean swimming pools.
+S nočními diskotékami. | With night discos.
+Ráda si povídám s inteligentními dcerami. | I like chatting with intelligent daughters.
+## Všichni, každý, žádný
+všichni, každý, žádný | all, every, no (the topic of the exercises)
+Každý člověk má rád čokoládu. | Every person likes chocolate. (singular)
+Všichni lidé mají rádi čokoládu. | All people like chocolate. (plural; the same meaning)
+singulár: každá žena, každý den, každý člověk | singular: every woman, every day, every person
+plurál: 1. všichni studenti, všechny studentky | plural, nominative: all students (men), all students (women)
+3. všem studentům a studentkám | plural, dative: to all students
+6. ve všech hodinách | plural, locative: in all lessons
+sg. (ono) všechno je důležité (= vše) | neuter singular: everything is important
+žádný úkol, žádný smysl, žádný student (z těch studentů) | singular: no task, no sense, no student (of those students)
+pl. Žádné úkoly nejsou nemožné. | plural: No tasks are impossible.
+1. ti všichni studenti, ty všechny studentky, ty všechny vlaky | nominative: all those students (men), all those students (women), all those trains
+ta všechna auta parkují v garáži | all those cars are parked in the garage
+2. těch všech studentů, studentek, vlaků, aut | genitive: of all those students, students (women), trains, cars
+3. těm všem studentům, studentkám, vlakům, autům | dative: to all those students, students (women), trains, cars
+4. ty všechny studenty, studentky, vlaky; ta všechna auta | accusative: all those students, students (women), trains; all those cars
+6. těch všech studentech, studentkách, vlacích, autech | locative: in all those students, students (women), trains, cars
+7. těmi všemi studenty, studentkami, vlaky, auty | instrumental: with all those students, students (women), trains, cars
+každý člověk = chudý člověk | every person = a poor person (the same endings)
+každá žena = chudá žena | every woman = a poor woman
+všímám si každého domu = všímám si hezkého domu | I notice every house = I notice a nice house
+jako adjektivum | like an adjective
+KOHO, ČEHO: Ptám se všech studentů. | Genitive: I ask all the students.
+2. Bojím se vás (všech). | 2. I am afraid of you (all).
+KOHO, CO: Zvu vás všechny na oslavu. | Accusative: I invite all of you to the party.
+4. Vidím vás (všechny). | 4. I see you (all).
+d) Rád bych vás všechny pozval na svou výstavu obrazů. | I would like to invite all of you to my exhibition of paintings.
+pozvat koho, co na koho, co | to invite whom, what to whom, what
+e) Kvůli neprofesionálnímu chování vás všech jsme přišli o významného klienta. | Because of the unprofessional behaviour of all of you we lost an important client.
+posesivní genitiv | the possessive genitive
+ČÍ? | Whose?
+posesivní zájmeno: náš, váš, tvůj, tvého, našeho, jeho, její, jejích, jejímu | possessive pronouns: our, your, your, your (genitive), our (genitive), his, her, their, her (dative)
+počítač mladého muže | a young man's computer
+kniha mojí maminky | my mum's book
+auto starší sestry | an older sister's car
+Kdo má auto? > starší sestra | Who has the car? > the older sister
+chování vás všech = Kdo se choval neprofesionálně? > vy | the behaviour of all of you = Who behaved unprofessionally? > you
+Na výlet nejeli žádní moji kamarádi. = 0 % | None of my friends went on the trip. = 0 %
+Na výlet nejeli všichni mí kamarádi, jeli jen dva. | Not all my friends went on the trip, only two went.
+Neznám žádná moravská města. = 0 % | I do not know any Moravian towns. = 0 %
+Neznám všechna moravská města. | I do not know all the Moravian towns.
+Znám jen dvě. | I know only two.
+Znám jenom pár moravských měst. | I know only a few Moravian towns.
+Ve třídě nejsou žádní kluci. = je to holčičí třída | There are no boys in the class. = it is a girls' class
+## Literature (pictures)
+Co je literatura? | What is literature?
+kniha, knihy | a book, books
+psát | to write
+poezie | poetry
+rým | a rhyme
+básnička | a little poem
+báseň | a poem
+spisovatel píše knihy | a writer writes books
+knihovna | a library
+půjčit si knihy a vrátit je | to borrow books and return them
+román | a novel
+detektiv (Ma) | a detective (a masculine animate noun)
+detektivka (F) - žánr | a detective story (feminine) - a genre
+čtenář/ka čte knihy | a reader reads books
+knižní předloha | a book the film is based on
+drama (N) = text pro divadlo | a drama (neuter) = a text for the theatre
+knihkupectví | a bookshop
+kupujeme knihy | we buy books
+## Book genres: matching
+O jaké žánry jde? | Which genres are meant?
+A. Detektivka – zločin, policie, detektiv, záhada | A. Detective story - crime, police, a detective, a mystery
+B. Poezie – básně, rýmy, pocity, příroda | B. Poetry - poems, rhymes, feelings, nature
+C. Sci-fi – budoucnost, vesmír, roboti, technologie | C. Sci-fi - the future, space, robots, technology
+D. Pohádka – kouzla, princezny, draci, dobro | D. Fairy tale - magic, princesses, dragons, good
+E. Komiks – obrázky, bubliny, krátké dialogy | E. Comic - pictures, speech bubbles, short dialogues
+F. Román – láska, vztahy, rodina, život | F. Novel - love, relationships, family, life
+1. pohádka (zámek, princezna, drak) | 1. a fairy tale (a castle, a princess, a dragon)
+2. detektivka (detektiv s lupou, stopy) | 2. a detective story (a detective with a magnifying glass, footprints)
+3. sci-fi (kosmonaut a robot na Marsu) | 3. sci-fi (an astronaut and a robot on Mars)
+4. román (zamilovaný pár) | 4. a novel (a couple in love)
+5. poezie (kniha s básní) | 5. poetry (a book with a poem)
+6. komiks (bubliny, OMG!, CRASH!) | 6. a comic (speech bubbles, OMG!, CRASH!)
+Podle děje řekněte, o jaký žánr se jedná: | Say from the plot which genre it is:
+1. Hlavní hrdina cestuje na Mars a potká tam neznámé bytosti. | 1. The main hero travels to Mars and meets unknown beings there. (sci-fi)
+2. Mladá žena se zamiluje do svého kolegy, ale jejich vztah není jednoduchý. | 2. A young woman falls in love with her colleague, but their relationship is not simple. (novel)
+3. V lese žije malý drak, který hledá svou rodinu. | 3. A little dragon lives in the forest and looks for his family. (fairy tale)
+4. V muzeu někdo ukradne vzácný obraz. Policie hledá zloděje. | 4. Someone steals a rare painting in a museum. The police look for the thieves. (detective story)
+5. Básník píše o jaru, lásce a přírodě. | 5. A poet writes about spring, love and nature. (poetry)
+6. Dva kamarádi bojují proti zločincům. Jejich příběh vidíme v obrázcích a bublinách. | 6. Two friends fight against criminals. We see their story in pictures and speech bubbles. (comic)
+## Discussion about reading
+Co rádi čtete? | What do you like to read?
+Jaký žánr nečtete vůbec? | Which genre do you not read at all?
+Čtete každý den? | Do you read every day?
+Kdy rádi (nejraději) čtete? | When do you like (most) to read?
+Co preferujete? Knihy, nebo filmy? | What do you prefer? Books or films?
+Jaký je rozdíl mezi knihou a filmem? | What is the difference between a book and a film?
+Kupujete si knihy, nebo chodíte do knihovny? | Do you buy books or do you go to the library?
+Jaká byla tvoje oblíbená dětská kniha? | What was your favourite children's book?
+Myslíte si, že lidé dnes málo čtou? | Do you think people read little today?
+Jaký žánr je populární ve vaší zemi? | Which genre is popular in your country?
+Vzdělávací texty - vědecké články - populárně naučné | Educational texts - scientific articles - popular science
+odborné články = specifické lexikum | specialist articles = specific vocabulary
+papírová kniha vs e-kniha (čtečka knih) | a paper book against an e-book (an e-reader)
 `;
 const CLASS_NOTES = {};
 { let sections;

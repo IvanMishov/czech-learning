@@ -264,6 +264,29 @@ const GRAMMAR = [
 ['Film and theatre','Ty filmy mě {nudí}. (bore)','nudit','Nudit means to bore: films bore me.',['baví','zajímají','nudím']],
 ['Film and theatre','Když začne představení, zvedne se {opona}. (curtain)','opona','The curtain in a theatre is opona.',['šatna','lóže','jeviště']],
 
+['Instrumental plural','Jsem spokojená s {anglickými} učebnicemi. (English)','anglický','Hard adjectives take -ými in the instrumental plural: anglickými.',['anglických','anglickým','anglickími'],7],
+['Instrumental plural','Mluvím s {hezkými} profesorkami. (nice)','hezký','Hezký is a hard adjective: -ými.',['hezkími','hezkých','hezkým'],7],
+['Instrumental plural','Seznámím se se {zahraničními} studenty. (foreign)','zahraniční','Adjectives in -ní are soft: -ími, so zahraničními.',['zahraničnými','zahraničních','zahraničním'],7],
+['Instrumental plural','Dívám se na film s {perfektními} herci. (perfect)','perfektní','Soft adjectives in -ní take -ími: perfektními.',['perfektnými','perfektních','perfektním'],7],
+['Instrumental plural','Ráda si povídám s {inteligentními} dcerami. (intelligent)','inteligentní','Soft adjectives in -ní take -ími: inteligentními.',['inteligentnými','inteligentních','inteligentním'],7],
+['Instrumental plural','Jezdím domů {nočními} autobusy. (night)','noční','Noční is soft, so -ími: nočními.',['nočnými','nočních','nočním'],7],
+['Instrumental plural','Zabývám se {zajímavými} projekty. (interesting)','zajímavý','Zajímavý is hard: -ými.',['zajímavími','zajímavých','zajímavým'],7],
+['Instrumental plural','Hraju si s {malými} syny. (small)','malý','Malý is hard: -ými, and the y after l is written y: malými.',['malími','malých','malým'],7],
+['Všichni, každý, žádný','{Všichni} studenti mají rádi čokoládu. (all)','všichni, men','With men in the nominative plural: všichni.',['Všechny','Všechna','Všech']],
+['Všichni, každý, žádný','Ty {všechny} studentky jsou chytré. (all)','všechen, women','With feminine nouns in the nominative plural: všechny.',['Všichni','Všechna','Všech']],
+['Všichni, každý, žádný','Ta {všechna} auta parkují v garáži. (all)','všechen, neuter','With neuter nouns in the nominative plural: všechna.',['všechny','všichni','všech']],
+['Všichni, každý, žádný','Ptám se {všech} studentů. (all)','ptát se, genitive','Ptát se takes the genitive plural: všech studentů.',['všem','všechny','všemi']],
+['Všichni, každý, žádný','Zvu vás {všechny} na oslavu. (all of you)','zvát, accusative','Zvát takes the accusative plural: všechny.',['všichni','všech','všem']],
+['Všichni, každý, žádný','Rozdávám dárky {všem} studentům. (all)','dative plural','The dative plural of všechen is všem.',['všech','všemi','všechny']],
+['Všichni, každý, žádný','Ve {všech} hodinách mluvíme česky. (all)','locative plural','The locative plural: ve všech hodinách.',['všem','všemi','všechny']],
+['Všichni, každý, žádný','Mluvím se {všemi} studenty. (all)','instrumental plural','S takes the instrumental plural: se všemi studenty.',['všech','všem','všechny']],
+['Všichni, každý, žádný','{Každý} člověk má rád čokoládu. (every)','každý','Každý is singular, so the verb is singular: má.',['Všichni','Každá','Každého']],
+['Všichni, každý, žádný','{Žádné} úkoly nejsou nemožné. (no)','žádný, plural','Žádný is like an adjective; plural -é, and the verb is negative: nejsou.',['Žádní','Žádná','Žádný']],
+['Všichni, každý, žádný','Ve třídě nejsou {žádní} kluci. (no)','žádný, men','With men in the plural, žádný becomes žádní.',['žádné','žádná','žádný']],
+['Všichni, každý, žádný','Neznám {žádná} moravská města. (no)','žádný, neuter plural','Neuter plural: žádná. The verb must be negative: neznám.',['žádné','žádní','žádný']],
+['Všichni, každý, žádný','Všímám si {každého} domu. (every)','každý, genitive','Každý changes like an adjective; všímat si takes the genitive: každého.',['každý','každému','každém']],
+['Všichni, každý, žádný','Na výlet nejeli {žádní} moji kamarádi. (none)','žádný + nejeli','Žádní means 0 %. Compare: nejeli všichni, jeli jen dva.',['všichni','každý','všechny']],
+
 ];
 // English to Czech, for writing: [english, [accepted], reason]
 const SENTENCES = [

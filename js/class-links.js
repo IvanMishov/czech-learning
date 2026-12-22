@@ -463,5 +463,19 @@ const CLASS_LINKS = {
    "boty - slovní zásoba",
    "https://www.czechstepbystep.cz/cyklistika-2-2"
   ]
+ ],
+ "2026-12-21": [
+  [
+   "instrumentál pl.",
+   "https://wordwall.net/cs/resource/11844350/instrument%C3%A1l-pl"
+  ],
+  [
+   "všichni",
+   "https://learningapps.org/18163439"
+  ],
+  [
+   "každý, žádný, všichni",
+   "https://wordwall.net/cs/resource/37032533/ka%C5%BEd%C3%BD-%C5%BE%C3%A1dn%C3%BD-v%C5%A1ichni"
+  ]
  ]
 };
