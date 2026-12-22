@@ -3564,6 +3564,137 @@ Jaký žánr je populární ve vaší zemi? | Which genre is popular in your cou
 Vzdělávací texty - vědecké články - populárně naučné | Educational texts - scientific articles - popular science
 odborné články = specifické lexikum | specialist articles = specific vocabulary
 papírová kniha vs e-kniha (čtečka knih) | a paper book against an e-book (an e-reader)
+# 2026-12-22
+## New Year's resolutions: "Moje předsevzetí na rok 2027 (1–3 věci)"
+Moje předsevzetí na rok 2027 (1–3 věci) | My resolutions for the year 2027 (1–3 things)
+Tomáš: Budu mluvit česky jako Čech. | Tomáš: I will speak Czech like a Czech.
+Budu studovat na univerzitě. | I will study at a university.
+Naučím se vařit nová jídla. | I will learn to cook new dishes.
+Eliška: 1. Chci být přijata na vysokou školu. | Eliška: 1. I want to be accepted at a university.
+2. Více cestovat a poznávat nové země. | 2. To travel more and get to know new countries.
+3. Zlepšit svou češtinu. | 3. To improve my Czech.
+Sportovat, číst knihy, trávit méně času na sociálních sítích, vydělávat víc peněz, vzít maminku na dovolenou. | To do sport, to read books, to spend less time on social media, to earn more money, to take mum on holiday.
+Jára Cimrman | Jára Cimrman (a famous fictional Czech genius)
+Anna: 1. Umět česky na úrovni B2; 2. Cestovat / jet do Francie; 3. Ochutnat langoš | Anna: 1. To know Czech at level B2; 2. To travel / go to France; 3. To try a langoš (fried dough)
+Karolína: Dostat se na univerzitu | Karolína: To get into a university
+Naučit se španělsky | To learn Spanish
+Koupit hodně věcí | To buy a lot of things
+Petr: 1. Naučit se česky a umět mluvit jako místní | Petr: 1. To learn Czech and be able to speak like a local
+2. Sportovat víc / více než teď | 2. To do more sport than now
+3. Zlepšit své umění obchodovat na burze | 3. To improve my skill of trading on the stock exchange
+4. Poté češtiny, naučit se taky arabsky a španělsky | 4. After Czech, to learn Arabic and Spanish too
+5. Začít číst knihy | 5. To start reading books
+Jakub: Budu mluvit česky jako Čech | Jakub: I will speak Czech like a Czech
+Budu studovat na univerzitě. | I will study at a university.
+Budu více cestovat a poznávat nové země. | I will travel more and get to know new countries.
+Martin: Chci chodit víc ven. | Martin: I want to go out more.
+Naučit se české pády | To learn the Czech cases
+Žít v Praze dlouho | To live in Prague for a long time
+dát si / dávat si předsevzetí (N) | to make a resolution (a neuter noun)
+novoroční předsevzetí | a New Year's resolution
+předsevzetí = plány na nový rok | a resolution = plans for the new year
+=> přestat kouřit | => to stop smoking
+=> začít sportovat | => to start doing sport
+=> hodně sportovat | => to do a lot of sport
+=> číst knihy | => to read books
+= změna oproti starému roku | = a change compared with the old year
+## Winter and the holidays (pictures)
+7. Co můžeme dělat v zimě na horách? | 7. What can we do in the mountains in winter?
+lyžovat | to ski
+bruslit | to ice-skate
+sáňkovat | to go sledging
+postavit, stavět sněhuláka | to build (perfective, imperfective) a snowman
+koulovat se | to have a snowball fight
+V zimě stavíme sněhuláka. | In winter we build a snowman.
+V zimě sáňkujeme (jezdíme na saních). | In winter we go sledging (we ride on a sledge).
+sáňky | a sledge
+saně | a sleigh (plural, "na saních")
+jezdit na běžkách - běžkovat | to go cross-country skiing
+běžky = malé, tenké lyže > nelyžujeme | cross-country skis = small, thin skis > we do not "ski" (lyžovat)
+13. 14. (pictures: a person writing "2021 goals", a person on cross-country skis) | 13. 14. (pictures: writing resolutions; cross-country skiing)
+Na horách napadlo hodně sněhu. | A lot of snow fell in the mountains.
+Čert a anděl chodí s Mikulášem. | The devil and the angel walk with Saint Nicholas.
+Přináší dětem dárky 5. prosince. | He brings the children presents on 5 December.
+zpívat písničku | to sing a song
+recitovat básničku | to recite a little poem
+31. 12. a 1. 1. | 31 December and 1 January
+na Silvestra / na Nový rok děláme ohňostroje | on New Year's Eve / on New Year's Day we make fireworks
+oslavovat, slavit | to celebrate (imperfective)
+Po oslavě můžeme mít kocovinu, protože jsme pili alkohol. | After a party we can have a hangover, because we drank alcohol.
+Bolí nás hlava. | Our heads hurt.
+Není nám dobře. | We do not feel well.
+Dcera je zlobivá, proto je maminka rozzlobená / nazlobená. | The daughter is naughty, so the mother is angry.
+= dcera neposlouchá | = the daughter is disobedient (neposlušná)
+Jíme čočku 1. ledna, protože nám přinese hodně peněz. | We eat lentils on 1 January, because they will bring us a lot of money.
+čočka vypadá jako mince | lentils look like coins
+## Chat phrases
+Alespoň = aspoň | Alespoň means the same as aspoň (at least).
+To je ale krásné počasí! | What beautiful weather!
+Tobě to ale sluší!!!! | That really suits you!
+WOW | WOW
+Něco podobného | Something similar
+Teď jsem si to uvědomil. > aha | Now I have realised it. > aha
+## Všechno, všichni in the cases
+všichni-všechny-všechna-všechno | all (the topic of the exercise)
+kdo, co se týká koho, čeho | who, what concerns whom, what
+Pravidla se týkají všech studentů. | The rules concern all students.
+Pravidla platí pro všechny studenty. | The rules apply to all students.
+podívat se na koho, co | to look at whom, what
+povídat si o kom, čem | to chat about whom, what
+sg. všechno: 1 to, 2 toho, 3 tomu, 4 to, 6 tom, 7 tím | singular (všechno): nominative to, genitive toho, dative tomu, accusative to, locative tom, instrumental tím
+pl. všichni: 1 ti, ty, ty, ta; 2 těch; 3 těm; 4 ty, ty, ty, ty; 6 těch; 7 těmi | plural (všichni): nominative ti (men), ty, ty, ta; genitive těch; dative těm; accusative ty; locative těch; instrumental těmi
+1. To je pro dnešek všechno. | 1. That is all for today.
+2. Bez toho všeho, co leží v kufru, nemůžeme jet na dovolenou. | 2. Without all of that which is lying in the suitcase, we cannot go on holiday.
+3. Rozumím všemu, co říkáš. | 3. I understand everything you say.
+4. Mám všechno, co si přeju. Mám všechno, nic nepotřebuju koupit. | 4. I have everything I wish for. I have everything, I do not need to buy anything.
+6. S mojí nejlepší kamarádkou mluvíme úplně o všem. | 6. With my best friend we talk about absolutely everything.
+7. Souhlasím se vším, co jsi řekl. | 7. I agree with everything you said.
+Answers: 1. všechno, 2. všeho, 3. všemu, 4. všechno, 6. všem, 7. vším | Answers: všechno, všeho, všemu, všechno, všem, vším
+úplně (100 %) | completely (100 %)
+vůbec (0 %) | not at all (0 %)
+Ty jsi řekl všechno a já se vším souhlasím. | You said everything and I agree with everything.
+Jsem proti všemu, co jsme tady slyšeli. | I am against everything we heard here.
+rozumět všemu | to understand everything
+rozumět všem větám | to understand all the sentences
+příbuzný = rodina | a relative = family
+záležet na kom, čem | to depend on whom, what; to matter to
+záležet komu, čemu | to matter to whom, what
+na kom, čem = mám o ně starost | on whom, what = I worry about them
+## Líbit se, sednout si, počítat s
+Líbí se komu, čemu | Líbit se: to like (whom, what in the dative)
+kdo, co | who, what (the thing liked, in the nominative)
+Líbí se mi Petr. | I like Petr.
+líbí se komu, čemu na kom na čem kdo, co | líbit se (dative) + na (locative) + the thing liked
+Líbí se mi na Petrovi jeho vlasy. | I like Petr's hair (about him).
+sednout si = sednu si | to sit down (perfective) = I will sit down
+sedět | to sit, to be seated
+O víkendu bude párty. O víkendu pořádám / dělám / organizuju párty. Počítám s tebou. | There will be a party at the weekend. At the weekend I am holding / doing / organising a party. I am counting on you.
+= Ty na té párty budeš taky. | = You will be at that party too.
+Ty přijdeš na moji párty. | You will come to my party.
+učitelé říkají: „Na výletě počítáme se všemi studenty.“ | teachers say: "On the trip we are counting on all the students."
+= Pojedou všichni studenti. | = All the students will go.
+Učitelé vědí, že pojedou všichni studenti. | The teachers know that all the students will go.
+předpokládají | they assume
+## Až: future clauses
+Radek půjde na fotbal, až skončí v práci. = Až Radek skončí v práci, půjde na fotbal. | Radek will go to football when he finishes work. = When Radek finishes work, he will go to football.
+a) Až se naobědvám, půjdu na procházku. = Půjdu na procházku, až se naobědvám. | a) When I have had lunch, I will go for a walk.
+b) Až tě seznámím s maminkou, dáme si kávu a dezert. = Dáme si kávu a dezert, až tě seznámím s maminkou. | b) When I introduce you to mum, we will have coffee and dessert.
+c) Až přečtu knížku, rád ji půjčím. = Rád půjčím tu knížku, až ji přečtu. | c) When I have read the book, I will gladly lend it.
+d) Až udělám poslední zkoušku, oslavím to. = Budu slavit, až udělám poslední zkoušku. | d) When I do my last exam, I will celebrate it.
+(((potom))) to oslavím | (((afterwards))) I will celebrate it
+e) Až nakoupíš, uvařím oběd. = Uvařím oběd, až nakoupíš. | e) When you have shopped, I will cook lunch.
+až | až (three uses)
+a) budoucí čas: Až skončím v práci, půjdeme na procházku. | a) the future: When I finish work, we will go for a walk.
+b) míra, kolik toho je, jak moc: Alkohol může mít až 70 %. | b) degree, how much there is: Alcohol can have up to 70 %.
+c) od do: Obchod je otevřený 8:00–20:00. | c) from to: The shop is open 8:00–20:00.
+Do této třídy chodí žáci ve věku 7–8 let. | Pupils aged 7–8 come to this class.
+## Czech books
+O ČEM KNIHY JSOU? | What are the books about?
+… správnost ověřte na internetu. | … check that you are right on the internet.
+Alena Mornštajnová: Hana (román) | Alena Mornštajnová: Hana (a novel)
+Kateřina Tučková: Žítkovské bohyně | Kateřina Tučková: The Žítková Goddesses
+Vojtěch Matocha: Prašina | Vojtěch Matocha: Prašina (Dust)
+knižní předloha = film je natočený podle knihy / film je inspirovaný knihou | the book a film is based on = the film is made from the book / the film is inspired by the book
 `;
 const CLASS_NOTES = {};
 { let sections;

@@ -477,5 +477,11 @@ const CLASS_LINKS = {
    "každý, žádný, všichni",
    "https://wordwall.net/cs/resource/37032533/ka%C5%BEd%C3%BD-%C5%BE%C3%A1dn%C3%BD-v%C5%A1ichni"
   ]
+ ],
+ "2026-12-22": [
+  [
+   "všichni, všechny, všechna, všechno",
+   "https://wordwall.net/resource/19579638/v%C5%A1ichni-v%C5%A1echny-v%C5%A1echna-v%C5%A1echno"
+  ]
  ]
 };

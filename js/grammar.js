@@ -287,6 +287,16 @@ const GRAMMAR = [
 ['Všichni, každý, žádný','Všímám si {každého} domu. (every)','každý, genitive','Každý changes like an adjective; všímat si takes the genitive: každého.',['každý','každému','každém']],
 ['Všichni, každý, žádný','Na výlet nejeli {žádní} moji kamarádi. (none)','žádný + nejeli','Žádní means 0 %. Compare: nejeli všichni, jeli jen dva.',['všichni','každý','všechny']],
 
+['Všechno, všichni','To je pro dnešek {všechno}. (all)','všechno, nominative','In the nominative neuter singular: všechno.',['všeho','všemu','vším']],
+['Všechno, všichni','Bez toho {všeho}, co leží v kufru, nemůžeme jet. (without all)','bez + genitive','Bez takes the genitive: bez toho všeho.',['všechno','všemu','vším']],
+['Všechno, všichni','Rozumím {všemu}, co říkáš. (everything)','rozumět + dative','Rozumět takes the dative: všemu.',['všechno','vším','všeho']],
+['Všechno, všichni','S kamarádkou mluvíme úplně o {všem}. (everything)','o + locative','O takes the locative: o všem.',['všechno','vším','všemu']],
+['Všechno, všichni','Souhlasím se {vším}, co jsi řekl. (everything)','souhlasit s + instrumental','S takes the instrumental: se vším.',['všem','všechno','všemu']],
+['Všechno, všichni','Pravidla platí pro {všechny} studenty. (all)','pro + accusative','Pro takes the accusative: pro všechny studenty.',['všichni','všech','všem']],
+['Všechno, všichni','Pravidla se týkají {všech} studentů. (all)','týkat se + genitive','Týkat se takes the genitive: všech studentů.',['všichni','všem','všemi']],
+['Až: future clauses','{Až} skončím v práci, půjdeme na procházku. (when)','future clause','Až introduces a future clause: when I have finished.',['Když','Jestli','Protože']],
+['Až: future clauses','Až se {naobědvám}, půjdu na procházku. (have lunch)','perfective present','After až the verb is perfective, in the present form, with a future meaning.',['naobědoval jsem','obědvám','budu obědvat']],
+['Až: future clauses','Počítám {s} tebou na party. (on you)','počítat s','Počítat takes s + instrumental: s tebou.',['na','o','pro']],
 ];
 // English to Czech, for writing: [english, [accepted], reason]
 const SENTENCES = [

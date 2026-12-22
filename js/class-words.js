@@ -556,6 +556,26 @@ půjčit si = to borrow :: Vzít si věc na chvíli a potom ji vrátit. :: To ta
 čtečka = e-reader :: Přístroj, na kterém čteme e-knihy. :: A device for reading e-books. :: Do kufru jsem dal *čtečku*. :: I put my e-reader in the suitcase.
 e-kniha = e-book :: Kniha v počítači nebo ve čtečce. :: A book on a computer or an e-reader. :: *E-knihy* jsou lehké. :: E-books are light.
 odborný článek = specialist article :: Text pro odborníky se zvláštními slovy. :: A text for experts with special words. :: Čtu *odborný článek* o medicíně. :: I am reading a specialist article about medicine.
+# Winter and New Year @ 22. 12.
+sněhulák = snowman :: Postava ze sněhu, kterou děti staví v zimě. :: A figure made of snow that children build in winter. :: V zimě stavíme *sněhuláka*. :: In winter we build a snowman.
+sáňkovat = to go sledging :: Jezdit z kopce na sáňkách. :: To ride down a hill on a sledge. :: Děti rády *sáňkují* na horách. :: Children like sledging in the mountains.
+bruslit = to ice-skate :: Jezdit po ledu na bruslích. :: To glide on ice in skates. :: V zimě chodíme *bruslit*. :: In winter we go ice-skating.
+koulovat se = to have a snowball fight :: Házet po sobě sněhové koule. :: To throw snowballs at each other. :: Děti se na zahradě *koulují*. :: The children are having a snowball fight in the garden.
+běžky = cross-country skis :: Malé, tenké lyže na běhání po sněhu. :: Small, thin skis for going across snow. :: Na hory jedu s *běžkami*. :: I am going to the mountains with cross-country skis.
+Silvestr = New Year's Eve :: Poslední den roku, 31. prosince. :: The last day of the year, 31 December. :: Na *Silvestra* děláme ohňostroje. :: On New Year's Eve we set off fireworks.
+ohňostroj = fireworks :: Světla a výbuchy na nebi při oslavě. :: Lights and bangs in the sky at a celebration. :: O půlnoci byl velký *ohňostroj*. :: At midnight there were big fireworks.
+kocovina = hangover :: Bolest hlavy po alkoholu. :: A headache and bad feeling after alcohol. :: Ráno mám *kocovinu*. :: In the morning I have a hangover.
+předsevzetí = resolution :: Plán na nový rok, třeba přestat kouřit. :: A plan for the new year, for example to stop smoking. :: Mám dvě novoroční *předsevzetí*. :: I have two New Year's resolutions.
+čočka = lentils :: Malá kulatá zrna, která jíme 1. ledna. :: Small round seeds we eat on 1 January. :: Na Nový rok jíme *čočku*. :: On New Year's Day we eat lentils.
+zlobivý = naughty :: Dítě, které neposlouchá a dělá problémy. :: A child who does not obey and makes trouble. :: Ten chlapec je *zlobivý*. :: That boy is naughty.
+neposlušný = disobedient :: Neposlouchá, co mu někdo říká. :: Not doing what he or she is told. :: Naše dcera je dnes *neposlušná*. :: Our daughter is disobedient today.
+rozzlobený = angry :: Má zlost, protože se stalo něco špatného. :: Feeling anger because something bad happened. :: Maminka je *rozzlobená*. :: Mum is angry.
+aspoň = at least :: Alespoň trochu, minimálně. :: A small amount, as a minimum. :: Dej mi *aspoň* kousek. :: Give me at least a piece.
+uvědomit si = to realise :: Najednou něčemu rozumět. :: To suddenly understand something. :: Teď jsem *si* to *uvědomil*. :: Now I have realised it.
+příbuzný = relative :: Člověk z rodiny. :: A person from your family. :: Mám v Praze *příbuzné*. :: I have relatives in Prague.
+počítat s = to count on :: Čekat, že někdo něco udělá nebo přijde. :: To expect that someone will do something or come. :: *Počítám s* tebou na party. :: I am counting on you for the party.
+pořádat = to organise :: Připravit akci, třeba party. :: To prepare an event, such as a party. :: O víkendu *pořádám* party. :: At the weekend I am organising a party.
+předpokládat = to assume :: Myslet si, že něco bude pravda. :: To think that something will be true. :: *Předpokládám*, že přijdeš. :: I assume you will come.
 `.split('\n')) {
   if (l.startsWith('# ')) { const [name, dates] = l.slice(2).split(' @ '); topic = name; if (!WORD_TOPICS.some(t => t.name === name)) WORD_TOPICS.push({ name, dates }); continue; }
   if (!l.includes(' :: ')) continue;
